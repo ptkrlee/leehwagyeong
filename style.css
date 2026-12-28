@@ -77,7 +77,8 @@ footer{background:var(--black);color:#b9bac4;font-size:.95rem;padding-block:28px
 .hero{--d:#14151B;--l:#EEF0F2;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--d) 50%,var(--l) 50%)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;min-height:clamp(560px,calc(100vh - 63px),760px);align-items:center;padding-block:48px}
 /* 사진의 옷 경계(가로 44.86%)를 화면 한가운데에 맞춤 */
-.duo{position:absolute;left:50%;bottom:0;height:94%;width:auto;transform:translateX(-44.86%)}
+/* 크기를 정수로 맞춰야 얼굴이 또렷함 */
+.duo{--h:min(714px,max(526px,round(down,calc((100vh - 63px)*.94),1px)));position:absolute;bottom:0;height:var(--h);width:auto;left:calc(50% - round(var(--h)*.3724,1px))}
 .dark{max-width:300px}
 .light{color:var(--black);justify-self:end;width:250px}
 h1{font-size:clamp(3.4rem,6.6vw,5.6rem)}
@@ -105,7 +106,7 @@ header nav{margin-left:auto}
 @media(max-width:480px){.rows .link{grid-column:1}}
 @media(max-width:480px){:lang(en) nav{gap:0;justify-content:space-between}:lang(en) nav a{font-size:.76rem;letter-spacing:-.01em}}
 @media(max-width:760px){:lang(en) .slogan br,:lang(en) .intro br{display:none}}
-@media(max-width:1080px){.dark{max-width:230px}.light{width:215px}.duo{height:78%}}
+@media(max-width:1080px){.dark{max-width:230px}.light{width:215px}.duo{--h:500px}}
 @media(max-width:860px){.hero{background:none}
 .duo{position:static;display:block;height:auto;width:100%;transform:none;aspect-ratio:1/1.02;object-fit:contain;object-position:50% 100%;background:linear-gradient(90deg,var(--d) 45.65%,var(--l) 45.65%)}
 .hero .wrap{display:block;min-height:0;padding:0;max-width:none}
