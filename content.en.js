@@ -1,0 +1,197 @@
+/* 영문 페이지(en.html)의 글입니다. 고치는 규칙은 content.js와 같습니다.
+   content.js에 새 항목을 넣으면 여기에도 영어로 한 줄 넣어 주세요. */
+const CONTENT = {
+  draft: false,
+  email: "ptkrlee@gmail.com",
+  photo: "",
+
+  identity: [
+    { title: "Researcher", photo: "images/researcher.webp", alt: "Hwa Gyeong Lee in a white coat with arms crossed",
+      text: "As a physical therapist, I take questions from the clinic into research and technology." },
+    { title: "Educator", photo: "images/speaker.webp", alt: "Hwa Gyeong Lee smiling, chin resting on one hand",
+      text: "I teach healthy movement in university classrooms and in the community." },
+    { title: "Musician", photo: "images/musician.webp", alt: "Hwa Gyeong Lee playing the violin on stage",
+      text: "I play the violin, and I study how musicians can keep playing for a lifetime." },
+  ],
+
+  about: `Getting out of bed on your own in the morning.
+Walking to the market nearby and back.
+Sitting down at the table with someone you love.
+And playing again the instrument you have loved for years.
+
+An ordinary day, the kind we pass through without noticing, is made of countless physical abilities and movements.
+
+The people I met in the clinic as a physical therapist, the data I worked through as a researcher, and the questions I shared with students as an educator all led me to one subject.
+
+How can we go on living as ourselves as we grow older, and after illness or disability?
+
+I study human movement and everyday life, from geriatric rehabilitation, sarcopenia and integrated community care to performing arts medicine and digital health.
+
+There is one reason I keep researching, teaching and taking on new challenges.
+So that everyone can live their own life, on their own terms.`,
+
+  expertise: [
+    { title: "Healthy Aging", color: "#008765",
+      text: "Geriatric rehabilitation, sarcopenia and integrated community care. I help people stay on their feet and keep living in the place they call home." },
+    { title: "Performing Arts Medicine", color: "#E5162B",
+      text: "Musicians' health and playing-related musculoskeletal disorders. I study the body that lets people keep making the music they love." },
+    { title: "Digital Health", color: "#0047C7",
+      text: "AI-based care, motion analysis and technology commercialization. I connect technology and rehabilitation so that daily life does not break down without warning." },
+  ],
+
+  career: [
+    { when: "2026.06 – present", title: "PTbro Co., Ltd., Corporate R&D Center", text: "Director" },
+    { when: "2025.07 – present", title: "Doctor Chiyu Co., Ltd.", text: "Co-founder and former co-CEO, now executive director" },
+    { when: "2023.09 – present", title: "Refit Therapy, Home-Visit Exercise Service Center", text: "Founder and director" },
+    { when: "2024.03 – present", title: "Pusan National University Yangsan Hospital, Convergence Medical Institute of Technology", text: "Researcher, Department of Rehabilitation Medicine" },
+    { when: "2023.03 – present", title: "Kyungnam College of Information & Technology, Department of Physical Therapy", text: "Adjunct lecturer. Integumentary physical therapy, activities of daily living, hydrotherapy, medical law, pathology, pediatric physical therapy" },
+  ],
+
+  societies: [
+    { when: "Present", title: "Korean Sarcopenia Physical Therapy Subcommittee Society", text: "Director of Education" },
+    { when: "2024.03 – present", title: "Korean Society of Performing Arts Medicine", text: "Secretary" },
+    { when: "2024.03 – present", title: "Korean Council of Physical Therapists in Elderly Care Facilities", text: "Head of the Gyeongsang branch" },
+    { when: "2024.03 – present", title: "Busan Healing Association", text: "Secretary General" },
+    { when: "2024.01 – present", title: "Korean Physical Therapy Association, Gyeongnam Branch", text: "Director of Academic Affairs" },
+    { when: "2023.10 – present", title: "Korean Society of Sarcopenia Physical Therapy", text: "Chair, Special Committee on Exercise" },
+  ],
+
+  past: [
+    { when: "2023.03 – 2026 fall semester", title: "Kyungnam University, Department of Physical Therapy", text: "Adjunct lecturer. Integumentary physical therapy, rehabilitation medicine, evidence-based physical therapy, medical law, diagnostic imaging, clinical documentation" },
+    { when: "2025.12 – 2026.02", title: "Pukyong National University, research center for active senior healthcare", text: "Postdoctoral researcher" },
+    { when: "2025.01 – 2025.12", title: "Dankook University Hospital", text: "Researcher, AI-based automated toileting care robot" },
+    { when: "2024.03 – 2025.02", title: "Gagopa Integrated Senior Welfare Center", text: "Physical therapist" },
+    { when: "2021.03 – 2023.02", title: "Severance Rehabilitation Hospital, Yonsei University Health System", text: "Physical therapist" },
+    { when: "2019.02 – 2021.02", title: "Korean Physical Therapy Association, Gyeongnam Branch", text: "Head of Academic Affairs" },
+  ],
+
+  education: [
+    { when: "Enrolled", title: "Bachelor of Music program, Dong-Eui University, continuing education institute", text: "" },
+    { when: "2024.08", title: "Ph.D. in Physical Therapy, Kyungnam University", text: "Dissertation on the effects of an 8-week dual-task fall prevention exercise program on body composition, physical function, balance, cognition and psychosocial characteristics in older adults" },
+    { when: "2021.02", title: "M.S. in Physical Therapy, Kyungnam University", text: "Thesis on scalp myofascial release for pain and quality of life in patients with tension-type headache, with a 6-month follow-up" },
+    { when: "2019.02", title: "B.S. in Physical Therapy, Kyungnam University", text: "" },
+  ],
+
+  licenses: [
+    { when: "2019", title: "Licensed Physical Therapist, Republic of Korea", text: "Ministry of Health and Welfare" },
+    { when: "2021", title: "Orthopedic Manual Physical Therapist", text: "Korean orthopedic manual physical therapy society" },
+    { when: "2021", title: "Integrated Neuro-Developmental Treatment (INDT)", text: "Korean integrative physical therapy society" },
+    { when: "2019", title: "Lymphedema Therapist (MLD, CDT, CLT)", text: "Norton School of Lymphatic Therapy, USA" },
+    { when: "2016, 2020", title: "Sports Instructor for All, Level 2 (Bodybuilding, Taekwondo)", text: "Korea Sports Promotion Foundation" },
+    { when: "2022", title: "Adult and Child First Aid, Bloodborne Pathogens, Oxygen Administration, Workplace CPR/AED", text: "First Response Training International" },
+    { when: "2022", title: "Youth Sports Instructor (Bodybuilding)", text: "Korea Sports Promotion Foundation" },
+    { when: "2020", title: "International Taekwondo Master, 3rd Class", text: "Kukkiwon" },
+    { when: "2020", title: "Brain Yoga Instructor, Level 1", text: "Korea Healing Association" },
+    { when: "2020", title: "Physio Pilates Instructor, Level 2", text: "Korea Anti-Aging Association" },
+    { when: "2015", title: "Gymstick Muscle Instructor's Trainer", text: "Gymstick Korea" },
+  ],
+
+  awards: [
+    { when: "2026.08", title: "Grand Prize, International Conference", text: "ITC 2026, Korea Therapy Association" },
+    { when: "2026", title: "Commendation from the Governor of Gyeongsangnam-do", text: "For contributions to public health and health care services" },
+    { when: "2024", title: "Top Prize, International Conference", text: "2024 BUSAN International Conference" },
+    { when: "2024", title: "Best Paper Award, International Conference", text: "Korea Society for Neuromuscular Physical Therapy and Japan Society for Physical Therapy International Conference" },
+    { when: "2020", title: "Grand Prize, International Conference", text: "KSIM & ICSPTS International Conference" },
+    { when: "2020", title: "Commendation, 215th International Taekwondo Master Course", text: "Kukkiwon World Taekwondo Academy" },
+    { when: "2019", title: "Commendation from the Minister of Culture, Sports and Tourism", text: "For contributions to the PyeongChang 2018 Olympic and Paralympic Winter Games" },
+    { when: "2017", title: "Encouragement Prize, 2nd Marine Leisure Youth Job Creation Idea Contest", text: "Ministry of Oceans and Fisheries" },
+    { when: "2016", title: "Excellence Prize, 1st Marine Leisure Youth Job Creation Idea Contest", text: "Ministry of Oceans and Fisheries" },
+  ],
+
+  papers: [
+    { when: "2026.12", title: "Effectiveness of Lordotic Curve-Controlled Traction with or without Rotational Technique on Lumbar Intervertebral Disc Disease: A Randomized Controlled Trial", text: "Medicine, 105(51), e51800", link: "https://doi.org/10.1097/MD.0000000000051800" },
+    { when: "In press", title: "Resolving Fifth-Digit Discomfort in Violinists: An Ergonomic Approach to Anatomical Limitations", text: "Journal of Hand Therapy, 39(3), SCI" },
+    { when: "In press", title: "Effects of 12-Week Blood Flow Restriction Exercise Program on Body Composition, Physical Function, and Balance in Sarcopenic Older Women", text: "Journal of Therapy, 2(1)" },
+    { when: "2024", title: "Development and Validation of the Korean Physical Therapy Work Environment Scale (K-PTWES)", text: "Journal of The Korean Society of Integrative Medicine, 12(2), 65-76. In Korean" },
+    { when: "2024", title: "Effects of Draw-In Bridge Exercise with Taping or Visual Feedback on Abdominal Muscle Activity", text: "Journal of The Korean Society of Integrative Medicine, 12(2), 177-186" },
+    { when: "2023", title: "Association of Hemodialysis and Sarcopenia: A Systematic Review", text: "Journal of The Korean Society of Integrative Medicine, 11(3), 185-194. In Korean" },
+    { when: "2022", title: "Effects of a Scalp Myofascial Release Technique on Pain and Quality of Life for Patients with Tension-Type Headache", text: "Journal of International Academy of Physical Therapy Research, 13(2), 2628-2634" },
+    { when: "2022", title: "Effect of Oyster Shell Thermal Therapy on Metabolic Disease Risk Factors, Respiratory Health and Immune-Related Variables in Patients with Metabolic Diseases", text: "Journal of The Korean Society of Integrative Medicine, 10(4), 229-240. In Korean" },
+    { when: "2022", title: "Physical Therapy Approach and Management for Lymphedema: Expert Opinion", text: "Journal of The Korean Society of Integrative Medicine, 10(3), 73-84. In Korean" },
+    { when: "2021", title: "Effects of a Single Session of Brain Yoga on Brain-Derived Neurotrophic Factor and Cognitive Short-Term Memory in Men Aged 20-29 Years", text: "Journal of The Korean Society of Integrative Medicine, 9(4), 91-103" },
+    { when: "2021", title: "Effects of Scalp Myofascial Technique and Manual Therapy on Pain and Quality of Life in Tension Type Headache Patients: Six Month Follow-up Results", text: "Journal of The Korean Society of Integrative Medicine, 9(2), 119-130, KCI" },
+    { when: "2019", title: "Effects of a Smart Phone-Based Game on Balance Ability and Dizziness in Healthy Adult Individuals", text: "Journal of Human Sport and Exercise, 14(4), 793-801, SCOPUS" },
+    { when: "2018", title: "Effects of a Single-Session Cognitive Enhancement Fitness Program on Serum Brain-Derived Neurotrophic Factor Levels and Cognitive Function in Middle Aged Women", text: "Journal of Sports Science and Medicine, 17(1), 110-116, SCI" },
+  ],
+
+  talks: [
+    { when: "2025.10", title: "Left Arm Ergonomic Strategy in Violin Players with 5th Finger Shortness", text: "Korean Academy of Rehabilitation Medicine" },
+    { when: "2024.07", title: "Measurement of Violinist's Performance Relating Scapular Dyskinesis and Trunk Asymmetry using 3D Scanner", text: "Performing Arts Medicine Association" },
+    { when: "2023.11", title: "Effects of Rib Cage Mobilization with Pectoralis Major Stretching on Vital Capacity for Rounded Shoulder Patients", text: "International Conference of KSIM" },
+  ],
+
+  books: [
+    { when: "2026.09", title: "Healthy Exercise Guidebook for Frailty Prevention", text: "Co-author, in Korean" },
+    { when: "2025", title: "Medical Law for Physical Therapists: A Metacognitive Study Guide", text: "Co-author, in Korean" },
+    { when: "2023", title: "Aqua Therapy", text: "Co-author, in Korean. Korea Healing Association" },
+    { when: "2023", title: "Brain Yoga", text: "Co-author, in Korean. Korea Healing Association" },
+    { when: "2025 – 2026", title: "Three patent applications", text: "Co-inventor" },
+  ],
+
+  lectures: [
+    { when: "2026.12.17", title: "Presentation at the 2026 Gyeongnam Integrated Care Results Conference", text: "Changwon City" },
+    { when: "2026.11.19", title: "Physical Assessment for Sarcopenia and Cognitive Assessment", text: "Gyeongnam Central Care Workers Support Center" },
+    { when: "2026.10.15", title: "Sports Taping", text: "Gyeongnam Central Care Workers Support Center · for care workers" },
+    { when: "2026.07.14", title: "Exercise Management for People with Disabilities", text: "Gyeongnam Regional Health and Medical Center for People with Disabilities · for people with disabilities, families and staff" },
+    { when: "2026.06.25", title: "Dementia Risk Education and Sports Taping", text: "Changwon Dounuri · for home care workers and others" },
+    { when: "2026.06.16", title: "Taping and Hands-On Cognitive Assessment", text: "Gyeongnam Eastern Veterans Affairs Office" },
+    { when: "2026.05.31", title: "Evidence-Based Assessment of Sarcopenia: Theory and Practice", text: "Korean Physical Therapy Association, Gyeongnam Branch" },
+    { when: "2025.12.16", title: "Safe Care for Everyone", text: "Jinhae Center for Independent Living" },
+    { when: "2025.06.30", title: "Wheelchair Transfer Skills and Taping", text: "Changwon City Home Care Center · for care workers and social workers" },
+    { when: "2025.06.15", title: "Community-Based Exercise Strategies for Preventing Sarcopenia", text: "Korean Physical Therapy Association, Gangwon Branch" },
+    { when: "2024.11.11", title: "Using Tape and Exercise Bands", text: "" },
+    { when: "2024.11.10", title: "Sarcopenia in the Community and Exercise Programs for Older Adults", text: "Korean Physical Therapy Association, Gyeonggi Branch" },
+    { when: "2024.10.30", title: "Taping for Patients and for Myself", text: "Gyeongnam Central Care Workers Support Center · for care workers" },
+    { when: "2024.07 – 08", title: "Refit Exercise for Preventing Sarcopenia", text: "Jindong Welfare Center" },
+    { when: "2024.04.28", title: "Understanding Sarcopenia and Current Trends", text: "Korean Physical Therapy Association, Gyeonggi Branch" },
+    { when: "2023.01 – 12", title: "Visiting Health Care Program", text: "Korea Spinal Cord Injury Association, Gyeongnam Branch" },
+  ],
+
+  lecturesEarly: [
+    { when: "2020.10.24", title: "Marine Healing Specialist Training: Brain Yoga", text: "Goseong County" },
+    { when: "2020.09 – 12", title: "Pain Clinic with a Physical Therapist", text: "Gyeongsangnam-do Office of Education" },
+    { when: "2019.09", title: "Marine Healing Pilot Program", text: "Uljin County" },
+    { when: "2019.03 – 12", title: "Medical Rehabilitation Pilates Instructor Training", text: "Kyungnam University, College of Health Sciences" },
+    { when: "2017.04.08", title: "Life Is Like a Journey: Taking a Pause", text: "" },
+    { when: "2016.08", title: "Anti-Aging Lifestyle Specialist Training: Brain Fitness and Yoga", text: "Regional job creation project, Ministry of Employment and Labor · course for cancer survivors" },
+    { when: "2014 – 2016", title: "Anti-Aging Camp: Brain Fitness and Yoga", text: "Yangsan City Public Health Center" },
+    { when: "2014 – 2015", title: "Diabetes Camp: Brain Fitness", text: "Busan-Ulsan-Gyeongnam society of endocrinology and metabolism" },
+  ],
+
+  programs: [
+    { when: "2025 – present", title: "Oryukdo Safe Walking Road, Korea Dulle Trail (Busan Nam-gu): program development and guided sessions", text: "Busan Healing Association" },
+    { when: "2024", title: "“Million Dollar Legs” exercise program for older adults", text: "Changwon city facilities corporation" },
+    { when: "2023", title: "“Maengmo Ride”, a spinning program for children's cognitive function", text: "Amway Korea" },
+    { when: "2022", title: "Video content on exercises for dementia prevention", text: "Severance Hospital YouTube channel" },
+    { when: "2020", title: "Exercise solution for children's healthy growth", text: "Doctor Exol" },
+    { when: "2019 – 2023", title: "Marine healing programs (walking, breathing, meditation, heat therapy)", text: "Ministry of Oceans and Fisheries" },
+    { when: "2015", title: "Brain Yoga program", text: "Kyungnam University anti-aging center" },
+    { when: "2014", title: "“Brain Fitness”, an exercise program for cognitive function in middle-aged women", text: "Amway Korea" },
+  ],
+
+  volunteer: [
+    { when: "2019.08", title: "Overseas volunteer, Nepal", text: "Hetauda" },
+    { when: "2019.01", title: "Overseas medical volunteer, Nepal", text: "Kyungnam University Hanma medical volunteer team, physical therapy. Hetauda" },
+    { when: "2018.07", title: "Overseas medical volunteer, Sri Lanka", text: "Kyungnam University Hanma medical volunteer team, physical therapy. Demodara" },
+    { when: "2018.01", title: "Overseas medical volunteer, Nepal", text: "Kyungnam University Hanma medical volunteer team, physical therapy. Hetauda" },
+    { when: "2018.01 – 03", title: "Volunteer, PyeongChang 2018 Olympic and Paralympic Winter Games", text: "Team support for Finland and Germany" },
+    { when: "2017.06", title: "Overseas training, University of Melbourne, Australia", text: "Kyungnam University health and welfare program, physical therapy" },
+    { when: "2017.01", title: "Overseas medical volunteer, Nepal", text: "Kyungnam University Hanma medical volunteer team, physical therapy. Hetauda" },
+    { when: "2016.10", title: "English interpreter, Tongyeong ITU Triathlon World Cup", text: "" },
+    { when: "2011.10 – 11", title: "Overseas volunteer, Vietnam", text: "Bac Giang" },
+  ],
+
+  projects: [
+    { title: "PTcare", text: "A platform for managing home-visit exercise assessments and records in one place. It tracks BBS, MBI, MoCA and physical function tests by client and session. In Korean.", link: "https://www.ptcarenote.kr/" },
+    { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Healing Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/" },
+  ],
+
+  journal: [],
+
+  services: [
+    { title: "Lectures", text: "Talks on healthy aging, sarcopenia, integrated care and musicians' health" },
+    { title: "Consulting", text: "Advice on rehabilitation and care programs and digital health technology" },
+    { title: "Research collaboration", text: "Joint work in geriatric rehabilitation, performing arts medicine and rehabilitation science" },
+    { title: "Columns and articles", text: "Writing on movement, aging and care" },
+  ],
+};

@@ -1,5 +1,6 @@
 /* ============================================================
    홈페이지의 글은 거의 모두 이 파일에 있습니다. 글을 바꿀 때는 이 파일만 고치세요.
+   영문 페이지(en.html)의 글은 content.en.js에 있으니 함께 고치세요.
 
    규칙 1) 따옴표 " " 또는 ` ` 안의 글자만 바꾸기
    규칙 2) 줄 끝의 쉼표 , 는 지우지 않기
@@ -62,7 +63,7 @@ const CONTENT = {
     { when: "2025.07 ~ 현재", title: "㈜닥터치유", text: "창업, 공동대표를 거쳐 사내이사" },
     { when: "2023.09 ~ 현재", title: "리핏테라피 방문운동서비스센터", text: "대표" },
     { when: "2024.03 ~ 현재", title: "양산부산대학교병원 의생명융합연구원", text: "재활의학과 연구원" },
-    { when: "2023.03 ~ 현재", title: "경남정보대학교 물리치료과", text: "외래교수. 피부물리치료, 일상생활활동, 수치료, 의료법규, 병리학" },
+    { when: "2023.03 ~ 현재", title: "경남정보대학교 물리치료과", text: "외래교수. 피부물리치료, 일상생활활동, 수치료, 의료법규, 병리학, 아동물리치료" },
   ],
 
   // 학회와 협회 활동
@@ -82,10 +83,12 @@ const CONTENT = {
     { when: "2025.01 ~ 2025.12", title: "단국대학교병원", text: "AI 기반 자동배설 관리로봇 연구원" },
     { when: "2024.03 ~ 2025.02", title: "가고파통합노인복지센터", text: "물리치료사" },
     { when: "2021.03 ~ 2023.02", title: "연세대학교의료원 신촌세브란스 재활병원", text: "물리치료사" },
+    { when: "2019.02 ~ 2021.02", title: "대한물리치료사협회 경상남도회", text: "학술부장" },
   ],
 
   // 학력
   education: [
+    { when: "재학 중", title: "동의대학교 미래교육원 음악학사 과정", text: "" },
     { when: "2024.08", title: "경남대학교 일반대학원 물리치료학 박사", text: "8주 간의 이중과제 낙상예방 운동프로그램이 노인의 신체조성과 기능, 균형, 인지기능 그리고 심리사회적 특성에 미치는 효과" },
     { when: "2021.02", title: "경남대학교 일반대학원 물리치료학 석사", text: "두피근막이완기법 적용이 긴장성두통 환자의 통증과 삶의 질에 대한 6개월 추적관찰 연구" },
     { when: "2019.02", title: "경남대학교 물리치료학 학사", text: "" },
@@ -98,24 +101,41 @@ const CONTENT = {
     { when: "2021", title: "통합 신경발달치료 INDT", text: "대한통합물리치료과학회" },
     { when: "2019", title: "Lymphedema Therapist", text: "Norton School of Lymphatic Therapy, USA" },
     { when: "2016, 2020", title: "2급 생활스포츠지도사 (보디빌딩, 태권도)", text: "국민체육진흥공단" },
+    { when: "2022", title: "성인 및 아동 응급처치, 혈액매개감염관리, 산소처치, 업무현장 CPR/AED", text: "First Response Training International" },
+    { when: "2022", title: "유소년스포츠지도사 (보디빌딩)", text: "국민체육진흥공단" },
+    { when: "2020", title: "국제 태권도 사범 3급", text: "국기원" },
+    { when: "2020", title: "브레인요가 지도사 1급", text: "한국치유협회" },
+    { when: "2020", title: "피지오필라테스 지도사 2급", text: "한국항노화협회" },
+    { when: "2015", title: "Gymstick Muscle Instructor's Trainer", text: "Gymstick Korea" },
   ],
 
   // 수상
   awards: [
+    { when: "2026.08", title: "국제학술대회 대상", text: "ITC 2026, Korea Therapy Association" },
     { when: "2026", title: "경상남도지사 표창", text: "도민건강과 보건의료서비스 향상 기여" },
     { when: "2024", title: "국제학술대회 최우수상", text: "2024 BUSAN International Conference" },
     { when: "2024", title: "국제학술대회 최우수논문상", text: "Korea Society for Neuromuscular Physical Therapy and Japan Society for Physical Therapy International Conference" },
     { when: "2020", title: "국제학술대회 대상", text: "KSIM & ICSPTS International Conference" },
+    { when: "2020", title: "제215기 국제 태권도 사범 연수 표창", text: "국기원 세계태권도연수원" },
     { when: "2019", title: "문화체육관광부 장관 표창", text: "2018 평창 동계올림픽대회 및 동계패럴림픽대회 개최 유공" },
+    { when: "2017", title: "제2회 해양레저 청년 일자리창출 아이디어 공모전 장려상", text: "해양수산부" },
+    { when: "2016", title: "제1회 해양레저 청년 일자리창출 아이디어 공모전 우수상", text: "해양수산부" },
   ],
 
   // 주요 논문
   papers: [
+    { when: "2026.12", title: "Effectiveness of Lordotic Curve-Controlled Traction with or without Rotational Technique on Lumbar Intervertebral Disc Disease: A Randomized Controlled Trial", text: "Medicine, 105(51), e51800", link: "https://doi.org/10.1097/MD.0000000000051800" },
     { when: "게재 예정", title: "Resolving Fifth-Digit Discomfort in Violinists: An Ergonomic Approach to Anatomical Limitations", text: "Journal of Hand Therapy, 39(3), SCI" },
     { when: "게재 예정", title: "Effects of 12-Week Blood Flow Restriction Exercise Program on Body Composition, Physical Function, and Balance in Sarcopenic Older Women", text: "Journal of Therapy, 2(1)" },
     { when: "2024", title: "한국형 물리치료근무환경 측정도구 개발 및 평가", text: "대한통합의학회지, 12(2), 65-76" },
+    { when: "2024", title: "Effects of Draw-In Bridge Exercise with Taping or Visual Feedback on Abdominal Muscle Activity", text: "대한통합의학회지, 12(2), 177-186" },
     { when: "2023", title: "혈액투석과 근감소증의 연관성에 관한 문헌고찰", text: "대한통합의학회지, 11(3), 185-194" },
     { when: "2022", title: "Effects of a Scalp Myofascial Release Technique on Pain and Quality of Life for Patients with Tension-Type Headache", text: "Journal of International Academy of Physical Therapy Research, 13(2), 2628-2634" },
+    { when: "2022", title: "대사질환자의 모려 온열요법이 대사질환 관련 변인과 면역 및 호흡건강 관련 변인에 미치는 영향", text: "대한통합의학회지, 10(4), 229-240" },
+    { when: "2022", title: "림프부종의 물리치료적 접근과 관리: 전문가 견해", text: "대한통합의학회지, 10(3), 73-84" },
+    { when: "2021", title: "Effects of a Single Session of Brain Yoga on Brain-Derived Neurotrophic Factor and Cognitive Short-Term Memory in Men Aged 20-29 Years", text: "대한통합의학회지, 9(4), 91-103" },
+    { when: "2021", title: "Effects of Scalp Myofascial Technique and Manual Therapy on Pain and Quality of Life in Tension Type Headache Patients: Six Month Follow-up Results", text: "대한통합의학회지, 9(2), 119-130, KCI" },
+    { when: "2019", title: "Effects of a Smart Phone-Based Game on Balance Ability and Dizziness in Healthy Adult Individuals", text: "Journal of Human Sport and Exercise, 14(4), 793-801, SCOPUS" },
     { when: "2018", title: "Effects of a Single-Session Cognitive Enhancement Fitness Program on Serum Brain-Derived Neurotrophic Factor Levels and Cognitive Function in Middle Aged Women", text: "Journal of Sports Science and Medicine, 17(1), 110-116, SCI" },
   ],
 
@@ -123,6 +143,7 @@ const CONTENT = {
   talks: [
     { when: "2025.10", title: "Left Arm Ergonomic Strategy in Violin Players with 5th Finger Shortness", text: "대한재활의학회" },
     { when: "2024.07", title: "Measurement of Violinist's Performance Relating Scapular Dyskinesis and Trunk Asymmetry using 3D Scanner", text: "Performing Arts Medicine Association" },
+    { when: "2023.11", title: "Effects of Rib Cage Mobilization with Pectoralis Major Stretching on Vital Capacity for Rounded Shoulder Patients", text: "International Conference of KSIM" },
   ],
 
   // 저서(모두 공저)와 특허
@@ -142,10 +163,53 @@ const CONTENT = {
     { when: "2026.07.14", title: "장애인 운동관리 교육", text: "경상남도 지역장애인보건의료센터 · 장애인, 가족, 종사자 대상" },
     { when: "2026.06.25", title: "치매 위험도 교육과 스포츠테이핑", text: "창원도우누리 · 재가활동사 등 대상" },
     { when: "2026.06.16", title: "테이핑 교육과 인지기능평가 실습", text: "경남동부보훈지청" },
+    { when: "2026.05.31", title: "근거기반 근감소증 평가 및 실습", text: "대한물리치료사협회 경남지부" },
     { when: "2025.12.16", title: "모두를 위한 안전한 돌봄", text: "진해장애인자립생활센터" },
     { when: "2025.06.30", title: "환자 이동(휠체어) 기술과 테이핑 교육", text: "창원시재가센터 · 요양보호사, 사회복지사 대상" },
+    { when: "2025.06.15", title: "지역사회 기반 근감소증 예방 운동프로그램 중재 전략", text: "대한물리치료사협회 강원지부" },
     { when: "2024.11.11", title: "테이프와 밴드 활용 교육", text: "" },
+    { when: "2024.11.10", title: "지역사회 근감소증 및 노인들을 위한 운동프로그램 적용 방법", text: "대한물리치료사협회 경기지부" },
     { when: "2024.10.30", title: "환자와 나를 위한 테이핑", text: "경상남도 중부권 돌봄노동자 지원센터 · 요양보호사 대상" },
+    { when: "2024.07 ~ 08", title: "청춘리핏체조: 근감소증 예방 운동프로그램", text: "진동종합복지관" },
+    { when: "2024.04.28", title: "근감소증의 이해와 최신 동향", text: "대한물리치료사협회 경기지부" },
+    { when: "2023.01 ~ 12", title: "찾아가는 헬스케어", text: "한국척수장애인협회 경상남도협회" },
+  ],
+
+  // 2022년 이전 강연
+  lecturesEarly: [
+    { when: "2020.10.24", title: "고성군민 해양치유 전문가 양성과정: 브레인요가", text: "고성군" },
+    { when: "2020.09 ~ 12", title: "물리치료사와 함께하는 통증클리닉", text: "경상남도교육청" },
+    { when: "2019.09", title: "해양치유 프로그램 시범운영", text: "울진군" },
+    { when: "2019.03 ~ 12", title: "메디컬재활 필라테스 지도자 양성과정", text: "경남대학교 건강과학대학" },
+    { when: "2017.04.08", title: "여행을 닮은 인생, 쉼표", text: "" },
+    { when: "2016.08", title: "항노화생활습관 관리전문가 인력양성: 브레인피트니스와 요가", text: "고용노동부 지역일자리창출사업 · 암경험자를 위한 과정" },
+    { when: "2014 ~ 2016", title: "항노화캠프: 브레인피트니스와 요가", text: "양산시보건소" },
+    { when: "2014 ~ 2015", title: "당뇨캠프: 브레인피트니스", text: "부울경 내분비대사학회" },
+  ],
+
+  // 프로그램 개발과 콘텐츠
+  programs: [
+    { when: "2025 ~ 현재", title: "코리아둘레길 쉼터연계 부산남구 오륙도 안전걷기로드 프로그램 개발과 체험 운영", text: "부산치유협회" },
+    { when: "2024", title: "‘백만불짜리다리’ 청춘체조 프로그램 운영", text: "창원시설공단" },
+    { when: "2023", title: "어린이 인지기능 개선 스피닝 ‘맹모라이드’ 개발", text: "한국암웨이" },
+    { when: "2022", title: "‘의사가 알려주는 치매예방운동’ 콘텐츠 제작", text: "세브란스 유튜브" },
+    { when: "2020", title: "어린이 건강성장 운동솔루션 개발", text: "닥터엑솔" },
+    { when: "2019 ~ 2023", title: "해양치유 프로그램(걷기, 호흡, 명상, 온열) 개발", text: "해양수산부" },
+    { when: "2015", title: "브레인요가 프로그램 개발", text: "경남대학교 건강항노화센터" },
+    { when: "2014", title: "중년여성 인지기능 개선 운동프로그램 ‘Brain Fitness’ 개발", text: "한국암웨이" },
+  ],
+
+  // 봉사와 국제 활동
+  volunteer: [
+    { when: "2019.08", title: "네팔 해외봉사", text: "헤타우다 지역" },
+    { when: "2019.01", title: "네팔 해외의료봉사", text: "경남대학교 한마의료봉사단, 물리치료. 헤타우다 지역" },
+    { when: "2018.07", title: "스리랑카 해외의료봉사", text: "경남대학교 한마의료봉사단, 물리치료. 데모다라 지역" },
+    { when: "2018.01", title: "네팔 해외의료봉사", text: "경남대학교 한마의료봉사단, 물리치료. 헤타우다 지역" },
+    { when: "2018.01 ~ 03", title: "2018 평창 동계올림픽 및 패럴림픽 자원봉사", text: "핀란드, 독일 선수단 지원" },
+    { when: "2017.06", title: "호주 멜버른 대학교 해외의료연수 수료", text: "경남대학교 보건복지특성화 사업, 물리치료" },
+    { when: "2017.01", title: "네팔 해외의료봉사", text: "경남대학교 한마의료봉사단, 물리치료. 헤타우다 지역" },
+    { when: "2016.10", title: "통영 ITU 트라이애슬론 월드컵 영어 통역", text: "" },
+    { when: "2011.10 ~ 11", title: "베트남 해외봉사", text: "박장 지역" },
   ],
 
   // 직접 만든 서비스. link에 주소를 적으면 바로가기가 생깁니다

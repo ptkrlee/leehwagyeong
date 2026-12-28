@@ -1,4 +1,5 @@
 // 화면을 그리는 파일입니다. 글을 바꿀 때는 content.js만 고치면 됩니다.
+const EN = document.documentElement.lang === "en";
 const isBlank = (t) => /^\s*\[[\s\S]*\]\s*$/.test(t || "");
 const make = (tag, text, cls) => {
   const el = document.createElement(tag);
@@ -28,16 +29,17 @@ document.querySelectorAll("[data-list]").forEach((box) => {
     if (item.en) a.append(make("p", item.en, "en"));
     if (show(item.text)) a.append(make("p", item.text, "text"));
     if (item.link) {
-      const link = make("a", "사이트 열기", "link");
+      const label = box.dataset.list === "papers" ? (EN ? "View article" : "논문 보기") : EN ? "Visit site" : "사이트 열기";
+      const link = make("a", label, "link");
       link.href = item.link;
       link.target = "_blank";
       link.rel = "noopener";
-      link.setAttribute("aria-label", `${item.title} 사이트 열기 (새 창)`);
+      link.setAttribute("aria-label", `${item.title}, ${label} ${EN ? "(new window)" : "(새 창)"}`);
       a.append(link);
     }
     if (show(item.body)) {
       const d = document.createElement("details");
-      d.append(make("summary", "이어 읽기"));
+      d.append(make("summary", EN ? "Read on" : "이어 읽기"));
       paragraphs(d, item.body);
       a.append(d);
     }
@@ -60,15 +62,23 @@ if (CONTENT.photo) {
 }
 
 const kind = document.getElementById("kind");
-[...CONTENT.services.map((s) => s.title), "기타"].forEach((t) => kind.add(new Option(t)));
+[...CONTENT.services.map((s) => s.title), EN ? "Other" : "기타"].forEach((t) => kind.add(new Option(t)));
 const form = document.getElementById("form");
 if (!CONTENT.email) {
   form.querySelector("button").disabled = true;
-  document.getElementById("status").textContent = "제안을 받을 이메일을 준비 중입니다.";
+  document.getElementById("status").textContent = EN ? "The contact address is not ready yet." : "제안을 받을 이메일을 준비 중입니다.";
 }
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const d = new FormData(form);
-  const subject = encodeURIComponent(`[${d.get("kind")} 제안] ${d.get("from")}`);
+  const subject = encodeURIComponent(`[${d.get("kind")}${EN ? "" : " 제안"}] ${d.get("from")}`);
   location.href = `mailto:${CONTENT.email}?subject=${subject}&body=${encodeURIComponent(d.get("message"))}`;
+});
+
+// 언어를 바꿔도 보던 구역으로 이동
+const lang = document.querySelector(".lang");
+lang.addEventListener("click", () => {
+  const y = document.querySelector("header").offsetHeight + 40;
+  const here = [...document.querySelectorAll("section:not([hidden])")].filter((s) => s.getBoundingClientRect().top <= y).pop();
+  lang.hash = here ? here.id : "";
 });
