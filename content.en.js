@@ -45,6 +45,7 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2023.09 – present", title: "Refit Therapy, Home-Visit Exercise Service Center", text: "Founder and director" },
     { when: "2024.03 – present", title: "Pusan National University Yangsan Hospital, Convergence Medical Institute of Technology", text: "Researcher, Department of Rehabilitation Medicine" },
     { when: "2023.03 – present", title: "Kyungnam College of Information & Technology, Department of Physical Therapy", text: "Adjunct lecturer. Integumentary physical therapy, activities of daily living, hydrotherapy, medical law, pathology, pediatric physical therapy" },
+    { when: "Present", title: "Global Human Times", text: "Medical Correspondent" },
   ],
 
   societies: [
