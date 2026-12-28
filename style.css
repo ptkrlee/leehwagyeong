@@ -71,3 +71,5 @@ footer{background:var(--black);color:#b9bac4;font-size:.95rem;padding-block:28px
 .rows .text{grid-column:2;font-size:1rem;line-height:1.65}
 @media(max-width:480px){.rows article{grid-template-columns:1fr}.rows .when,.rows h4,.rows .text{grid-column:1;grid-row:auto}}
 .link{display:inline-block;margin-top:10px;font-weight:600;text-decoration-color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:6px}
+.base{color:#c9cad4;margin-top:12px}
+@media(max-width:480px){nav{gap:0 12px}nav a{font-size:.85rem}}
