@@ -1,0 +1,60 @@
+// 화면을 그리는 파일입니다. 글을 바꿀 때는 content.js만 고치면 됩니다.
+const isBlank = (t) => /^\s*\[[\s\S]*\]\s*$/.test(t || "");
+const make = (tag, text, cls) => {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  if (cls) el.classList.add(cls);
+  if (isBlank(text)) el.classList.add("blank");
+  return el;
+};
+const paragraphs = (box, text) =>
+  text.trim().split(/\n\s*\n/).forEach((p) => box.append(make("p", p)));
+const show = (t) => t && (CONTENT.draft || !isBlank(t));
+
+document.querySelectorAll("[data-list]").forEach((box) => {
+  const group = box.closest(".group");
+  const items = CONTENT[box.dataset.list].filter((i) => show(i.title));
+  for (const item of items) {
+    const a = document.createElement("article");
+    if (item.color) a.style.setProperty("--mark", item.color);
+    if (show(item.when)) a.append(make("p", item.when, "when"));
+    a.append(make(group ? "h4" : "h3", item.title));
+    if (item.en) a.append(make("p", item.en, "en"));
+    if (show(item.text)) a.append(make("p", item.text, "text"));
+    if (show(item.body)) {
+      const d = document.createElement("details");
+      d.append(make("summary", "이어 읽기"));
+      paragraphs(d, item.body);
+      a.append(d);
+    }
+    box.append(a);
+  }
+  // 내용이 하나도 없으면 그 구역과 메뉴를 숨김
+  if (group && !items.length) group.hidden = true;
+  const section = box.closest("section");
+  if (!items.length && section.id !== "proposal" && !section.querySelector(".group:not([hidden])")) {
+    section.hidden = true;
+    document.querySelector(`nav a[href="#${section.id}"]`).hidden = true;
+  }
+});
+
+paragraphs(document.getElementById("about-text"), CONTENT.about);
+if (CONTENT.photo) {
+  const img = document.getElementById("photo");
+  img.src = CONTENT.photo;
+  img.hidden = false;
+}
+
+const kind = document.getElementById("kind");
+[...CONTENT.services.map((s) => s.title), "기타"].forEach((t) => kind.add(new Option(t)));
+const form = document.getElementById("form");
+if (!CONTENT.email) {
+  form.querySelector("button").disabled = true;
+  document.getElementById("status").textContent = "제안을 받을 이메일을 준비 중입니다.";
+}
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const d = new FormData(form);
+  const subject = encodeURIComponent(`[${d.get("kind")} 제안] ${d.get("from")}`);
+  location.href = `mailto:${CONTENT.email}?subject=${subject}&body=${encodeURIComponent(d.get("message"))}`;
+});
