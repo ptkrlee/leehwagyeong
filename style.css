@@ -74,20 +74,26 @@ footer{background:var(--black);color:#b9bac4;font-size:.95rem;padding-block:28px
 .base{color:#c9cad4;margin-top:12px}
 @media(max-width:480px){nav{gap:0 12px}nav a{font-size:.85rem}}
 
-.hero{position:relative;overflow:hidden}
-.hero .wrap{position:relative;z-index:1}
-.portrait{position:absolute;right:max(0px,calc(50% - 680px));top:0;height:100%;width:min(50%,680px);object-fit:cover;object-position:50% 15%;-webkit-mask:linear-gradient(90deg,transparent,#000 38%),linear-gradient(0deg,transparent,#000 22%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 38%),linear-gradient(0deg,transparent,#000 22%);mask-composite:intersect}
-h1{font-size:clamp(3.4rem,9vw,7.6rem)}
-#identity{padding-block:0 clamp(56px,8vw,104px)}
+.hero{--d:#14151B;--l:#EEF0F2;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--d) 50%,var(--l) 50%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;min-height:clamp(560px,calc(100vh - 63px),760px);align-items:center;padding-block:48px}
+/* 사진의 옷 경계(가로 44.86%)를 화면 한가운데에 맞춤 */
+.duo{position:absolute;left:50%;bottom:0;height:94%;width:auto;transform:translateX(-44.86%)}
+.dark{max-width:300px}
+.light{color:var(--black);justify-self:end;width:250px}
+h1{font-size:clamp(3.4rem,6.6vw,5.6rem)}
+.hero h1{margin-block:28px}
+.hero .slogan{font-size:1.1rem}
+.roles h3{font-size:1.02rem;font-weight:600;padding-block:13px;border-bottom:1px solid #c9ccd3}
+.light .intro{color:var(--soft);font-size:1rem}
+.light .actions{margin-top:26px}
+#identity{padding-top:0}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .faces img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .faces h3{font:600 1.45rem var(--serif);margin-top:20px}
 .faces h3::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--magenta);margin-left:4px}
-.faces .text{color:#b9bac4;margin-top:6px}
-@media(max-width:760px){.portrait{position:relative;right:0;display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-position:50% 25%;-webkit-mask:linear-gradient(0deg,transparent,#000 35%);mask:linear-gradient(0deg,transparent,#000 35%)}
-.hero .wrap{margin-top:-72px;padding-top:0}
-.faces{grid-template-columns:1fr;gap:44px}}
-@media(max-width:385px){header .wrap{padding-inline:16px}nav{gap:0 9px}nav a{font-size:.8rem}}
+.faces .text{color:var(--soft);margin-top:6px}
+@media(max-width:760px){.faces{grid-template-columns:1fr;gap:44px}}
+@media(max-width:385px){nav a{font-size:.8rem;letter-spacing:-.02em}:lang(en) nav a{font-size:.7rem}}
 
 .lang{font:600 .85rem var(--latin);text-decoration:none;border:1px solid #6b6d78;border-radius:2px;padding:5px 11px}
 .lang:hover{border-color:var(--magenta)}
@@ -99,3 +105,23 @@ header nav{margin-left:auto}
 @media(max-width:480px){.rows .link{grid-column:1}}
 @media(max-width:480px){:lang(en) nav{gap:0;justify-content:space-between}:lang(en) nav a{font-size:.76rem;letter-spacing:-.01em}}
 @media(max-width:760px){:lang(en) .slogan br,:lang(en) .intro br{display:none}}
+@media(max-width:1080px){.dark{max-width:230px}.light{width:215px}.duo{height:78%}}
+@media(max-width:860px){.hero{background:none}
+.duo{position:static;display:block;height:auto;width:100%;transform:none;aspect-ratio:1/1.02;object-fit:contain;object-position:50% 100%;background:linear-gradient(90deg,var(--d) 45.65%,var(--l) 45.65%)}
+.hero .wrap{display:block;min-height:0;padding:0;max-width:none}
+.dark,.light{justify-self:stretch;max-width:none;width:auto;padding:36px 24px 44px}
+.dark{background:var(--d)}.light{background:var(--l)}
+.hero h1 br{display:none}.hero h1{margin-block:18px}}
+:lang(en) .slogan br,:lang(en) .intro br{display:none}
+@media(min-width:861px){:lang(en) h1{font-size:clamp(2.9rem,5.4vw,4.7rem)}}
+/* 오른쪽 끝선 맞춤: 모든 구역이 본문 폭(.wrap)의 오른쪽 끝에서 끝나도록 */
+.prose p{max-width:none}
+@media(max-width:940px){header nav{order:0;width:auto;margin-left:auto;gap:0 14px}html{scroll-padding-top:4.5rem}}
+@media(max-width:800px){header nav{order:3;width:100%;margin-left:0;gap:0;justify-content:space-between}html{scroll-padding-top:6.5rem}}
+@media(max-width:760px){#photo{max-width:none}}
+@media(max-width:385px){:lang(en) nav a{font-size:.7rem}}
+.note{color:#b9bac4;font-size:.95rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input,select{height:52px}
+@media(max-width:480px){.pair{grid-template-columns:1fr}}
+select{padding-inline:10px}

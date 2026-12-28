@@ -70,9 +70,20 @@ if (!CONTENT.email) {
 }
 form.addEventListener("submit", (e) => {
   e.preventDefault();
+  // 빈칸(띄어쓰기)만 적은 항목은 보내지 않음
+  const empty = [...form.querySelectorAll("input, textarea")].find((el) => !el.value.trim());
+  if (empty) {
+    empty.value = "";
+    empty.reportValidity();
+    return;
+  }
   const d = new FormData(form);
-  const subject = encodeURIComponent(`[${d.get("kind")}${EN ? "" : " 제안"}] ${d.get("from")}`);
-  location.href = `mailto:${CONTENT.email}?subject=${subject}&body=${encodeURIComponent(d.get("message"))}`;
+  const rows = EN
+    ? [["Name and organization", "from"], ["Phone", "phone"], ["Email", "email"], ["Type of request", "kind"]]
+    : [["성함과 소속", "from"], ["연락처", "phone"], ["회신받을 이메일", "email"], ["제안 종류", "kind"]];
+  const body = [...rows.map(([label, name]) => `${label}: ${d.get(name).trim()}`), "", d.get("message").trim()].join("\r\n");
+  const subject = encodeURIComponent(`[${d.get("kind")}${EN ? "" : " 제안"}] ${d.get("from").trim()}`);
+  location.href = `mailto:${CONTENT.email}?subject=${subject}&body=${encodeURIComponent(body)}`;
 });
 
 // 언어를 바꿔도 보던 구역으로 이동

@@ -3,7 +3,15 @@
 const CONTENT = {
   draft: false,
   email: "ptkrlee@gmail.com",
-  photo: "",
+  photo: "images/hero.webp",
+
+  // 첫 화면 오른쪽에 보이는 대표 직함
+  roles: [
+    { title: "Director of R&D, PTBRO" },
+    { title: "Founder, Refit Therapy" },
+    { title: "Adjunct Lecturer, Physical Therapy" },
+    { title: "Medical Correspondent, GlobalHumanTimes" },
+  ],
 
   identity: [
     { title: "Researcher", photo: "images/researcher.webp", alt: "Hwa Gyeong Lee in a white coat with arms crossed",
@@ -40,30 +48,30 @@ So that everyone can live their own life, on their own terms.`,
   ],
 
   career: [
-    { when: "2026.06 – present", title: "PTbro Co., Ltd., Corporate R&D Center", text: "Director" },
-    { when: "2025.07 – present", title: "Doctor Chiyu Co., Ltd.", text: "Co-founder and former co-CEO, now executive director" },
+    { when: "2026.06 – present", title: "PTBRO, Corporate R&D Center", text: "Director" },
+    { when: "2025.07 – present", title: "Doctor Therapy Inc.", text: "Co-founder and former co-CEO, now executive director" },
     { when: "2023.09 – present", title: "Refit Therapy, Home-Visit Exercise Service Center", text: "Founder and director" },
-    { when: "2024.03 – present", title: "Pusan National University Yangsan Hospital, Convergence Medical Institute of Technology", text: "Researcher, Department of Rehabilitation Medicine" },
+    { when: "2024.03 – present", title: "Research Institute for Convergence of Biomedical Science and Technology, Pusan National University Yangsan Hospital", text: "Researcher, Department of Rehabilitation Medicine" },
     { when: "2023.03 – present", title: "Kyungnam College of Information & Technology, Department of Physical Therapy", text: "Adjunct lecturer. Integumentary physical therapy, activities of daily living, hydrotherapy, medical law, pathology, pediatric physical therapy" },
-    { when: "Present", title: "Global Human Times", text: "Medical Correspondent" },
+    { when: "Present", title: "GlobalHumanTimes", text: "Medical Correspondent" },
   ],
 
   societies: [
     { when: "Present", title: "Korean Sarcopenia Physical Therapy Subcommittee Society", text: "Director of Education" },
     { when: "2024.03 – present", title: "Korean Society of Performing Arts Medicine", text: "Secretary" },
     { when: "2024.03 – present", title: "Korean Council of Physical Therapists in Elderly Care Facilities", text: "Head of the Gyeongsang branch" },
-    { when: "2024.03 – present", title: "Busan Healing Association", text: "Secretary General" },
-    { when: "2024.01 – present", title: "Korean Physical Therapy Association, Gyeongnam Branch", text: "Director of Academic Affairs" },
+    { when: "2024.03 – present", title: "Busan Therapy Association", text: "Secretary General" },
+    { when: "2024.01 – present", title: "Korea Physical Therapy Association, Gyeongnam Branch", text: "Director of Academic Affairs" },
     { when: "2023.10 – present", title: "Korean Society of Sarcopenia Physical Therapy", text: "Chair, Special Committee on Exercise" },
   ],
 
   past: [
     { when: "2023.03 – 2026 fall semester", title: "Kyungnam University, Department of Physical Therapy", text: "Adjunct lecturer. Integumentary physical therapy, rehabilitation medicine, evidence-based physical therapy, medical law, diagnostic imaging, clinical documentation" },
-    { when: "2025.12 – 2026.02", title: "Pukyong National University, research center for active senior healthcare", text: "Postdoctoral researcher" },
+    { when: "2025.12 – 2026.02", title: "Smart Gym-Based Active Senior Healthcare Research Center, Pukyong National University", text: "Postdoctoral researcher" },
     { when: "2025.01 – 2025.12", title: "Dankook University Hospital", text: "Researcher, AI-based automated toileting care robot" },
     { when: "2024.03 – 2025.02", title: "Gagopa Integrated Senior Welfare Center", text: "Physical therapist" },
     { when: "2021.03 – 2023.02", title: "Severance Rehabilitation Hospital, Yonsei University Health System", text: "Physical therapist" },
-    { when: "2019.02 – 2021.02", title: "Korean Physical Therapy Association, Gyeongnam Branch", text: "Head of Academic Affairs" },
+    { when: "2019.02 – 2021.02", title: "Korea Physical Therapy Association, Gyeongnam Branch", text: "Head of Academic Affairs" },
   ],
 
   education: [
@@ -75,14 +83,14 @@ So that everyone can live their own life, on their own terms.`,
 
   licenses: [
     { when: "2019", title: "Licensed Physical Therapist, Republic of Korea", text: "Ministry of Health and Welfare" },
-    { when: "2021", title: "Orthopedic Manual Physical Therapist", text: "Korean orthopedic manual physical therapy society" },
+    { when: "2021", title: "Orthopedic Manual Physical Therapist", text: "Korean Academy of Orthopedic Manual Physical Therapy" },
     { when: "2021", title: "Integrated Neuro-Developmental Treatment (INDT)", text: "Korean integrative physical therapy society" },
     { when: "2019", title: "Lymphedema Therapist (MLD, CDT, CLT)", text: "Norton School of Lymphatic Therapy, USA" },
     { when: "2016, 2020", title: "Sports Instructor for All, Level 2 (Bodybuilding, Taekwondo)", text: "Korea Sports Promotion Foundation" },
     { when: "2022", title: "Adult and Child First Aid, Bloodborne Pathogens, Oxygen Administration, Workplace CPR/AED", text: "First Response Training International" },
     { when: "2022", title: "Youth Sports Instructor (Bodybuilding)", text: "Korea Sports Promotion Foundation" },
     { when: "2020", title: "International Taekwondo Master, 3rd Class", text: "Kukkiwon" },
-    { when: "2020", title: "Brain Yoga Instructor, Level 1", text: "Korea Healing Association" },
+    { when: "2020", title: "Brain Yoga Instructor, Level 1", text: "Korea Therapy Association" },
     { when: "2020", title: "Physio Pilates Instructor, Level 2", text: "Korea Anti-Aging Association" },
     { when: "2015", title: "Gymstick Muscle Instructor's Trainer", text: "Gymstick Korea" },
   ],
@@ -124,8 +132,8 @@ So that everyone can live their own life, on their own terms.`,
   books: [
     { when: "2026.09", title: "Healthy Exercise Guidebook for Frailty Prevention", text: "Co-author, in Korean" },
     { when: "2025", title: "Medical Law for Physical Therapists: A Metacognitive Study Guide", text: "Co-author, in Korean" },
-    { when: "2023", title: "Aqua Therapy", text: "Co-author, in Korean. Korea Healing Association" },
-    { when: "2023", title: "Brain Yoga", text: "Co-author, in Korean. Korea Healing Association" },
+    { when: "2023", title: "Aqua Therapy", text: "Co-author, in Korean. Korea Therapy Association" },
+    { when: "2023", title: "Brain Yoga", text: "Co-author, in Korean. Korea Therapy Association" },
     { when: "2025 – 2026", title: "Three patent applications", text: "Co-inventor" },
   ],
 
@@ -136,15 +144,15 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2026.07.14", title: "Exercise Management for People with Disabilities", text: "Gyeongnam Regional Health and Medical Center for People with Disabilities · for people with disabilities, families and staff" },
     { when: "2026.06.25", title: "Dementia Risk Education and Sports Taping", text: "Changwon Dounuri · for home care workers and others" },
     { when: "2026.06.16", title: "Taping and Hands-On Cognitive Assessment", text: "Gyeongnam Eastern Veterans Affairs Office" },
-    { when: "2026.05.31", title: "Evidence-Based Assessment of Sarcopenia: Theory and Practice", text: "Korean Physical Therapy Association, Gyeongnam Branch" },
+    { when: "2026.05.31", title: "Evidence-Based Assessment of Sarcopenia: Theory and Practice", text: "Korea Physical Therapy Association, Gyeongnam Branch" },
     { when: "2025.12.16", title: "Safe Care for Everyone", text: "Jinhae Center for Independent Living" },
     { when: "2025.06.30", title: "Wheelchair Transfer Skills and Taping", text: "Changwon City Home Care Center · for care workers and social workers" },
-    { when: "2025.06.15", title: "Community-Based Exercise Strategies for Preventing Sarcopenia", text: "Korean Physical Therapy Association, Gangwon Branch" },
+    { when: "2025.06.15", title: "Community-Based Exercise Strategies for Preventing Sarcopenia", text: "Korea Physical Therapy Association, Gangwon Branch" },
     { when: "2024.11.11", title: "Using Tape and Exercise Bands", text: "" },
-    { when: "2024.11.10", title: "Sarcopenia in the Community and Exercise Programs for Older Adults", text: "Korean Physical Therapy Association, Gyeonggi Branch" },
+    { when: "2024.11.10", title: "Sarcopenia in the Community and Exercise Programs for Older Adults", text: "Korea Physical Therapy Association, Gyeonggi Branch" },
     { when: "2024.10.30", title: "Taping for Patients and for Myself", text: "Gyeongnam Central Care Workers Support Center · for care workers" },
     { when: "2024.07 – 08", title: "Refit Exercise for Preventing Sarcopenia", text: "Jindong Welfare Center" },
-    { when: "2024.04.28", title: "Understanding Sarcopenia and Current Trends", text: "Korean Physical Therapy Association, Gyeonggi Branch" },
+    { when: "2024.04.28", title: "Understanding Sarcopenia and Current Trends", text: "Korea Physical Therapy Association, Gyeonggi Branch" },
     { when: "2023.01 – 12", title: "Visiting Health Care Program", text: "Korea Spinal Cord Injury Association, Gyeongnam Branch" },
   ],
 
@@ -160,11 +168,11 @@ So that everyone can live their own life, on their own terms.`,
   ],
 
   programs: [
-    { when: "2025 – present", title: "Oryukdo Safe Walking Road, Korea Dulle Trail (Busan Nam-gu): program development and guided sessions", text: "Busan Healing Association" },
-    { when: "2024", title: "“Million Dollar Legs” exercise program for older adults", text: "Changwon city facilities corporation" },
+    { when: "2025 – present", title: "Oryukdo Safe Walking Road, Korea Dulle Trail (Busan Nam-gu): program development and guided sessions", text: "Busan Therapy Association" },
+    { when: "2024", title: "“Million Dollar Legs” exercise program for older adults", text: "Changwon Facilities Corporation" },
     { when: "2023", title: "“Maengmo Ride”, a spinning program for children's cognitive function", text: "Amway Korea" },
     { when: "2022", title: "Video content on exercises for dementia prevention", text: "Severance Hospital YouTube channel" },
-    { when: "2020", title: "Exercise solution for children's healthy growth", text: "Doctor Exol" },
+    { when: "2020", title: "Exercise solution for children's healthy growth", text: "Dr.EXSol" },
     { when: "2019 – 2023", title: "Marine healing programs (walking, breathing, meditation, heat therapy)", text: "Ministry of Oceans and Fisheries" },
     { when: "2015", title: "Brain Yoga program", text: "Kyungnam University anti-aging center" },
     { when: "2014", title: "“Brain Fitness”, an exercise program for cognitive function in middle-aged women", text: "Amway Korea" },
@@ -184,7 +192,7 @@ So that everyone can live their own life, on their own terms.`,
 
   projects: [
     { title: "PTcare", text: "A platform for managing home-visit exercise assessments and records in one place. It tracks BBS, MBI, MoCA and physical function tests by client and session. In Korean.", link: "https://www.ptcarenote.kr/" },
-    { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Healing Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/" },
+    { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Therapy Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/" },
   ],
 
   journal: [],

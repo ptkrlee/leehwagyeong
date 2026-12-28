@@ -26,18 +26,23 @@
 </header>
 <main id="top">
   <div class="hero">
-    <img class="portrait" src="images/hero.webp" alt="검은 터틀넥을 입은 이화경의 흑백 프로필" width="1300" height="1560">
+    <img class="duo" src="images/duo.webp" alt="반은 검은 재킷, 반은 흰 가운을 입은 이화경" width="992" height="1195">
     <div class="wrap">
-      <p class="latin">LEE HWA GYEONG</p>
-      <p class="who">이화경, PT, Ph.D.</p>
-      <h1>보통의 <span>일상<i class="dot"></i></span></h1>
-      <p class="slogan">누군가에게는 당연한 하루가,<br>누군가에게는 회복하고 싶은 전부이기에.</p>
-      <p class="intro">인간의 움직임을 연구하고,<br>건강한 노화를 위한 재활과 돌봄을 설계합니다.</p>
-      <p class="actions"><a class="button" href="#proposal">강연 및 자문 요청</a><a class="plain" href="#about">소개 읽기</a></p>
+      <div class="dark">
+        <p class="latin">LEE HWA GYEONG</p>
+        <p class="who">이화경, PT, Ph.D.</p>
+        <h1>보통의 <br><span>일상<i class="dot"></i></span></h1>
+        <p class="slogan">누군가에게는 당연한 하루가,<br>누군가에게는 회복하고 싶은 전부이기에.</p>
+      </div>
+      <div class="light">
+        <div class="roles" data-list="roles"></div>
+        <p class="intro">인간의 움직임을 연구하고,<br>건강한 노화를 위한 재활과 돌봄을 설계합니다.</p>
+        <p class="actions"><a class="button" href="#proposal">강연 및 자문 요청</a><a class="plain" href="#about">소개 읽기</a></p>
+      </div>
     </div>
   </div>
-  <section id="identity" class="black" aria-label="이화경의 세 가지 모습"><div class="wrap"><div class="faces" data-list="identity"></div></div></section>
   <section id="about"><div class="wrap cols"><div><h2>보통의 일상을 위하여</h2><img id="photo" alt="이화경 프로필 사진" hidden></div><div id="about-text" class="prose"></div></div></section>
+  <section id="identity" aria-label="이화경의 세 가지 모습"><div class="wrap"><div class="faces" data-list="identity"></div></div></section>
   <section id="expertise" class="navy"><div class="wrap"><h2>전문 분야</h2><p class="base">세 분야의 바탕은 재활과학(Rehabilitation Science)입니다.</p><div class="fields" data-list="expertise"></div></div></section>
   <section id="career"><div class="wrap cols"><h2>경력과 학력</h2><div class="groups">
     <div class="group"><h3 class="gh">현재</h3><div class="list rows" data-list="career"></div></div>
@@ -59,8 +64,13 @@
   <section id="proposal" class="black"><div class="wrap cols">
     <div><h2>함께 일하기</h2><div class="list services" data-list="services"></div></div>
     <form id="form">
-      <label>성함과 소속<input name="from" required></label>
-      <label>제안 종류<select name="kind" id="kind"></select></label>
+      <p class="note">모든 항목을 적어 주세요.</p>
+      <label>성함과 소속<input name="from" autocomplete="name" required></label>
+      <div class="pair">
+        <label>연락처<input name="phone" type="tel" autocomplete="tel" pattern="[0-9+\(\) .\-]{7,20}" title="숫자와 - 기호로 적어 주세요" required></label>
+        <label>회신받을 이메일<input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>제안 종류<select name="kind" id="kind" required><option value="">선택해 주세요</option></select></label>
       <label>내용<textarea name="message" rows="6" required placeholder="일정, 장소, 대상, 예산을 적어 주시면 답변이 빨라집니다"></textarea></label>
       <button class="button">이메일로 보내기</button>
       <p id="status" role="status">버튼을 누르면 내용이 채워진 이메일 창이 열립니다.</p>

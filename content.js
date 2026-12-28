@@ -18,9 +18,17 @@ const CONTENT = {
   email: "ptkrlee@gmail.com",
 
   // 사진 파일을 같은 폴더에 올리고 파일 이름을 적으세요. 예: "profile.jpg"
-  photo: "",
+  photo: "images/hero.webp",
 
-  // 첫 화면 아래의 세 가지 모습. photo는 images 폴더의 사진 이름
+  // 첫 화면 오른쪽에 보이는 대표 직함
+  roles: [
+    { title: "㈜피티브로 기업부설연구소장" },
+    { title: "리핏테라피 대표" },
+    { title: "경남정보대학교 외래교수" },
+    { title: "글로벌휴먼타임즈 의료전문기자" },
+  ],
+
+  // 소개 아래의 세 가지 모습. photo는 images 폴더의 사진 이름
   identity: [
     { title: "연구하는 사람", photo: "images/researcher.webp", alt: "흰 가운을 입고 팔짱을 낀 이화경",
       text: "물리치료사로 임상에서 만난 질문을 연구와 기술로 풀어갑니다." },
