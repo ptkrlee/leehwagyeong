@@ -134,8 +134,11 @@ const CONTENT = {
   // 주요 논문
   papers: [
     { when: "2026.12", title: "Effectiveness of Lordotic Curve-Controlled Traction with or without Rotational Technique on Lumbar Intervertebral Disc Disease: A Randomized Controlled Trial", text: "Medicine, 105(51), e51800", link: "https://doi.org/10.1097/MD.0000000000051800" },
-    { when: "게재 예정", title: "Resolving Fifth-Digit Discomfort in Violinists: An Ergonomic Approach to Anatomical Limitations", text: "Journal of Hand Therapy, 39(3), SCI" },
-    { when: "게재 예정", title: "Effects of 12-Week Blood Flow Restriction Exercise Program on Body Composition, Physical Function, and Balance in Sarcopenic Older Women", text: "Journal of Therapy, 2(1)" },
+    { when: "2026.11", title: "Resolving Fifth-Digit Discomfort in Violinists: An Ergonomic Approach to Anatomical Limitations", text: "Journal of Hand Therapy, 온라인 선공개, SCI", link: "https://doi.org/10.1016/j.jht.2026.06.012" },
+    { when: "2026.06", title: "Effects of 12-Week Blood Flow Restriction Exercise Program on Body Composition, Physical Function, and Balance in Sarcopenic Older Women", text: "Journal of Therapy, 2(1), 75-81", link: "https://jtw.kr/journal/" },
+    { when: "2026.06", title: "A Study on the Correlation Between Academic Achievements and CoFit in College Students: Comparison with Wechsler Indices", text: "Journal of Therapy, 2(1), 135-144", link: "https://jtw.kr/journal/" },
+    { when: "2025.12", title: "The Concurrent Validity of CoFit Test: A Comparative Analysis with the Wechsler Digit Span Subtest", text: "Journal of Therapy, 1(2), 103-111", link: "https://jtw.kr/journal/" },
+    { when: "2025.06", title: "Effects of Combined Exercise on Cardiovascular Disease Factors and Insulin Resistance in Obese Adolescents", text: "Journal of Therapy, 1(1), 85-94", link: "https://jtw.kr/journal/" },
     { when: "2024", title: "한국형 물리치료근무환경 측정도구 개발 및 평가", text: "대한통합의학회지, 12(2), 65-76" },
     { when: "2024", title: "Effects of Draw-In Bridge Exercise with Taping or Visual Feedback on Abdominal Muscle Activity", text: "대한통합의학회지, 12(2), 177-186" },
     { when: "2023", title: "혈액투석과 근감소증의 연관성에 관한 문헌고찰", text: "대한통합의학회지, 11(3), 185-194" },
@@ -176,7 +179,7 @@ const CONTENT = {
     { when: "2025.12.16", title: "모두를 위한 안전한 돌봄", text: "진해장애인자립생활센터" },
     { when: "2025.06.30", title: "환자 이동(휠체어) 기술과 테이핑 교육", text: "창원시재가센터 · 요양보호사, 사회복지사 대상" },
     { when: "2025.06.15", title: "지역사회 기반 근감소증 예방 운동프로그램 중재 전략", text: "대한물리치료사협회 강원지부" },
-    { when: "2024.11.11", title: "테이프와 밴드 활용 교육", text: "" },
+    { when: "2024.11.11", title: "테이프와 밴드 활용 교육", text: "마산의료원" },
     { when: "2024.11.10", title: "지역사회 근감소증 및 노인들을 위한 운동프로그램 적용 방법", text: "대한물리치료사협회 경기지부" },
     { when: "2024.10.30", title: "환자와 나를 위한 테이핑", text: "경상남도 중부권 돌봄노동자 지원센터 · 요양보호사 대상" },
     { when: "2024.07 ~ 08", title: "청춘리핏체조: 근감소증 예방 운동프로그램", text: "진동종합복지관" },

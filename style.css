@@ -126,3 +126,4 @@ header nav{margin-left:auto}
 input,select{height:52px}
 @media(max-width:480px){.pair{grid-template-columns:1fr}}
 select{padding-inline:10px}
+.cv{margin-top:24px}
