@@ -122,6 +122,12 @@ const CONTENT = {
     { when: "2025 ~ 2026", title: "특허 출원 3건", text: "공동 발명" },
   ],
 
+  // 직접 만든 서비스. link에 주소를 적으면 바로가기가 생깁니다
+  projects: [
+    { title: "PTcare", text: "방문운동 평가와 기록을 한곳에서 관리하는 플랫폼. BBS, MBI, MoCA와 신체기능 평가를 대상자와 회차별로 이어서 기록합니다.", link: "https://www.ptcarenote.kr/" },
+    { title: "오륙도 안전걷기로드", text: "부산치유협회가 운영하는 해안길 걷기 체험의 안내와 신청 사이트. 테이핑, 바른자세 걷기, 자가회복 프로그램을 소개합니다.", link: "https://safetyroad.vercel.app/" },
+  ],
+
   // 삶의 기록: 새 글은 맨 위에 한 묶음 추가. body에 쓴 글은 눌러서 펼쳐 읽습니다
   journal: [
     { when: "[날짜]", title: "[첫 번째 기록 제목]", text: "[한 줄 요약]",

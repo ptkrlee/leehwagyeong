@@ -31,7 +31,7 @@ h1 .dot{animation:arrive .5s .5s both cubic-bezier(.2,.8,.3,1)}
 .button:hover{background:#c0006a}
 .button:disabled{background:#5b5d68;cursor:not-allowed}
 section{padding-block:clamp(56px,8vw,104px)}
-#papers,#journal{border-top:1px solid var(--line)}
+#papers,#projects,#journal{border-top:1px solid var(--line)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 56px}
 h2{font:600 clamp(1.6rem,3vw,2.2rem)/1.4 var(--serif)}
 h3{font-size:1.2rem;font-weight:650;line-height:1.5}
@@ -70,3 +70,4 @@ footer{background:var(--black);color:#b9bac4;font-size:.95rem;padding-block:28px
 .rows h4{margin:0;grid-column:2;font-size:1.05rem;font-weight:600;line-height:1.55}
 .rows .text{grid-column:2;font-size:1rem;line-height:1.65}
 @media(max-width:480px){.rows article{grid-template-columns:1fr}.rows .when,.rows h4,.rows .text{grid-column:1;grid-row:auto}}
+.link{display:inline-block;margin-top:10px;font-weight:600;text-decoration-color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:6px}

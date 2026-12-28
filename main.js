@@ -21,6 +21,14 @@ document.querySelectorAll("[data-list]").forEach((box) => {
     a.append(make(group ? "h4" : "h3", item.title));
     if (item.en) a.append(make("p", item.en, "en"));
     if (show(item.text)) a.append(make("p", item.text, "text"));
+    if (item.link) {
+      const link = make("a", "사이트 열기", "link");
+      link.href = item.link;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.setAttribute("aria-label", `${item.title} 사이트 열기 (새 창)`);
+      a.append(link);
+    }
     if (show(item.body)) {
       const d = document.createElement("details");
       d.append(make("summary", "이어 읽기"));
