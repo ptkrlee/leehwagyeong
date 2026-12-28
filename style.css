@@ -31,7 +31,7 @@ h1 .dot{animation:arrive .5s .5s both cubic-bezier(.2,.8,.3,1)}
 .button:hover{background:#c0006a}
 .button:disabled{background:#5b5d68;cursor:not-allowed}
 section{padding-block:clamp(56px,8vw,104px)}
-#papers,#projects,#journal{border-top:1px solid var(--line)}
+#papers,#lectures,#projects,#journal{border-top:1px solid var(--line)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 56px}
 h2{font:600 clamp(1.6rem,3vw,2.2rem)/1.4 var(--serif)}
 h3{font-size:1.2rem;font-weight:650;line-height:1.5}
@@ -87,3 +87,4 @@ h1{font-size:clamp(3.4rem,9vw,7.6rem)}
 @media(max-width:760px){.portrait{position:relative;right:0;display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-position:50% 25%;-webkit-mask:linear-gradient(0deg,transparent,#000 35%);mask:linear-gradient(0deg,transparent,#000 35%)}
 .hero .wrap{margin-top:-72px;padding-top:0}
 .faces{grid-template-columns:1fr;gap:44px}}
+@media(max-width:385px){header .wrap{padding-inline:16px}nav{gap:0 9px}nav a{font-size:.8rem}}
