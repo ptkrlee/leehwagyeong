@@ -19,6 +19,16 @@ const CONTENT = {
   // 사진 파일을 같은 폴더에 올리고 파일 이름을 적으세요. 예: "profile.jpg"
   photo: "",
 
+  // 첫 화면 아래의 세 가지 모습. photo는 images 폴더의 사진 이름
+  identity: [
+    { title: "연구하는 사람", photo: "images/researcher.webp", alt: "검은 옷을 입고 정면을 바라보는 이화경",
+      text: "물리치료사로 임상에서 만난 질문을 연구와 기술로 풀어갑니다." },
+    { title: "나누는 사람", photo: "images/speaker.webp", alt: "턱을 괴고 미소 짓는 이화경",
+      text: "대학 강의실과 지역사회에서 건강한 움직임을 이야기합니다." },
+    { title: "연주하는 사람", photo: "images/musician.webp", alt: "무대에서 바이올린을 연주하는 이화경",
+      text: "바이올린을 연주하며, 연주자가 오래 연주할 수 있는 몸을 연구합니다." },
+  ],
+
   // 인사말. 빈 줄을 넣으면 문단이 나뉩니다
   about: `아침에 스스로 침대에서 일어나는 일.
 두 발로 걸어 가까운 시장에 다녀오는 일.

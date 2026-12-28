@@ -16,6 +16,12 @@ document.querySelectorAll("[data-list]").forEach((box) => {
   const items = CONTENT[box.dataset.list].filter((i) => show(i.title));
   for (const item of items) {
     const a = document.createElement("article");
+    if (item.photo) {
+      const img = document.createElement("img");
+      img.src = item.photo;
+      img.alt = item.alt || "";
+      a.append(img);
+    }
     if (item.color) a.style.setProperty("--mark", item.color);
     if (show(item.when)) a.append(make("p", item.when, "when"));
     a.append(make(group ? "h4" : "h3", item.title));
@@ -40,7 +46,7 @@ document.querySelectorAll("[data-list]").forEach((box) => {
   // 내용이 하나도 없으면 그 구역과 메뉴를 숨김
   if (group && !items.length) group.hidden = true;
   const section = box.closest("section");
-  if (!items.length && section.id !== "proposal" && !section.querySelector(".group:not([hidden])")) {
+  if (!items.length && section.id !== "proposal" && section.id !== "identity" && !section.querySelector(".group:not([hidden])")) {
     section.hidden = true;
     document.querySelector(`nav a[href="#${section.id}"]`).hidden = true;
   }
