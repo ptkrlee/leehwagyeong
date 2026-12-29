@@ -151,6 +151,19 @@ const CONTENT = {
     { when: "2018", title: "Effects of a Single-Session Cognitive Enhancement Fitness Program on Serum Brain-Derived Neurotrophic Factor Levels and Cognitive Function in Middle Aged Women", text: "Journal of Sports Science and Medicine, 17(1), 110-116, SCI" },
   ],
 
+  // 연구사업 참여
+  research: [
+    { when: "2024.03 ~ 현재", title: "양산부산대학교병원 재활의학과 임상연구 3건", text: "연구원. 카메라를 이용한 견갑골이상증 진단방식의 유효성 검증, 슬관절 수술 후 일상생활 복귀를 위한 의사주도형 재활치료전략, 요추 추간판 탈출증 견인치료의 다기관 무작위배정 임상시험" },
+    { when: "2024.03 ~ 현재", title: "코리아둘레길 오륙도 안전걷기로드 개발 및 운영", text: "공동연구원. 문화체육관광부, 부산광역시 남구" },
+    { when: "2022 ~ 2024", title: "해양치유자원 효능 표준화 및 안전관리 기술 개발", text: "연구 참여. 해양수산과학기술진흥원" },
+    { when: "2020 ~ 2021", title: "경남 웰니스 관광 육성계획 수립", text: "연구 참여. 경상남도관광재단" },
+    { when: "2020", title: "‘물리치료사와 함께하는 통증클리닉’ 자료개발", text: "연구 참여. 경상남도교육청" },
+    { when: "2019", title: "가정용 CKC 척추측만 재활운동 기구 개발", text: "연구 참여. 경남대학교" },
+    { when: "2016", title: "3차원 척추교정 재활운동기구 디자인 및 개발", text: "연구 참여. 경남대학교" },
+    { when: "2015", title: "항노화서비스 맞춤형 인력양성", text: "연구 참여. 고용노동부 지역일자리창출사업" },
+    { when: "2014.09 ~ 12", title: "중년여성 인지기능 개선 운동프로그램 ‘Brain Fitness’ 개발", text: "연구 참여. 한국암웨이" },
+  ],
+
   // 국제학술대회 구두 발표
   talks: [
     { when: "2025.10", title: "Left Arm Ergonomic Strategy in Violin Players with 5th Finger Shortness", text: "대한재활의학회" },
@@ -201,14 +214,12 @@ const CONTENT = {
 
   // 프로그램 개발과 콘텐츠
   programs: [
-    { when: "2025 ~ 현재", title: "코리아둘레길 쉼터연계 부산남구 오륙도 안전걷기로드 프로그램 개발과 체험 운영", text: "부산치유협회" },
     { when: "2024", title: "‘백만불짜리다리’ 청춘체조 프로그램 운영", text: "창원시설공단" },
     { when: "2023", title: "어린이 인지기능 개선 스피닝 ‘맹모라이드’ 개발", text: "한국암웨이" },
     { when: "2022", title: "‘의사가 알려주는 치매예방운동’ 콘텐츠 제작", text: "세브란스 유튜브" },
     { when: "2020", title: "어린이 건강성장 운동솔루션 개발", text: "닥터엑솔" },
     { when: "2019 ~ 2023", title: "해양치유 프로그램(걷기, 호흡, 명상, 온열) 개발", text: "해양수산부" },
     { when: "2015", title: "브레인요가 프로그램 개발", text: "경남대학교 건강항노화센터" },
-    { when: "2014", title: "중년여성 인지기능 개선 운동프로그램 ‘Brain Fitness’ 개발", text: "한국암웨이" },
   ],
 
   // 봉사와 국제 활동

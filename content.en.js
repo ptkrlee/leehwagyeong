@@ -126,6 +126,19 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2018", title: "Effects of a Single-Session Cognitive Enhancement Fitness Program on Serum Brain-Derived Neurotrophic Factor Levels and Cognitive Function in Middle Aged Women", text: "Journal of Sports Science and Medicine, 17(1), 110-116, SCI" },
   ],
 
+  // Research projects
+  research: [
+    { when: "2024.03 – present", title: "Three clinical studies, Department of Rehabilitation Medicine, Pusan National University Yangsan Hospital", text: "Researcher. Validity of camera-based assessment of scapular dyskinesis; physician-led rehabilitation for return to daily life after knee surgery; multicenter randomized trial of traction for lumbar disc herniation" },
+    { when: "2024.03 – present", title: "Development and Operation of the Oryukdo Safe Walking Road, Korea Dulle Trail", text: "Co-researcher. Ministry of Culture, Sports and Tourism; Nam-gu, Busan" },
+    { when: "2022 – 2024", title: "Standardizing the Efficacy of Marine Healing Resources and Developing Safety Management Technology", text: "Research participant. Korea Institute of Marine Science & Technology Promotion" },
+    { when: "2020 – 2021", title: "Gyeongnam Wellness Tourism Development Plan", text: "Research participant. Gyeongnam Tourism Organization" },
+    { when: "2020", title: "Materials Development for “Pain Clinic with a Physical Therapist”", text: "Research participant. Gyeongsangnam-do Office of Education" },
+    { when: "2019", title: "Development of a Home CKC Exercise Device for Scoliosis Rehabilitation", text: "Research participant. Kyungnam University" },
+    { when: "2016", title: "Design and Development of a 3D Spinal Correction Exercise Device", text: "Research participant. Kyungnam University" },
+    { when: "2015", title: "Tailored Workforce Training for Anti-Aging Services", text: "Research participant. Regional job creation project, Ministry of Employment and Labor" },
+    { when: "2014.09 – 12", title: "“Brain Fitness”, an exercise program for cognitive function in middle-aged women", text: "Research participant. Amway Korea" },
+  ],
+
   talks: [
     { when: "2025.10", title: "Left Arm Ergonomic Strategy in Violin Players with 5th Finger Shortness", text: "Korean Academy of Rehabilitation Medicine" },
     { when: "2024.07", title: "Measurement of Violinist's Performance Relating Scapular Dyskinesis and Trunk Asymmetry using 3D Scanner", text: "Performing Arts Medicine Association" },
@@ -171,14 +184,12 @@ So that everyone can live their own life, on their own terms.`,
   ],
 
   programs: [
-    { when: "2025 – present", title: "Oryukdo Safe Walking Road, Korea Dulle Trail (Busan Nam-gu): program development and guided sessions", text: "Busan Therapy Association" },
     { when: "2024", title: "“Million Dollar Legs” exercise program for older adults", text: "Changwon Facilities Corporation" },
     { when: "2023", title: "“Maengmo Ride”, a spinning program for children's cognitive function", text: "Amway Korea" },
     { when: "2022", title: "Video content on exercises for dementia prevention", text: "Severance Hospital YouTube channel" },
     { when: "2020", title: "Exercise solution for children's healthy growth", text: "Dr.EXSol" },
     { when: "2019 – 2023", title: "Marine healing programs (walking, breathing, meditation, heat therapy)", text: "Ministry of Oceans and Fisheries" },
     { when: "2015", title: "Brain Yoga program", text: "Kyungnam University anti-aging center" },
-    { when: "2014", title: "“Brain Fitness”, an exercise program for cognitive function in middle-aged women", text: "Amway Korea" },
   ],
 
   volunteer: [
