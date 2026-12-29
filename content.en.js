@@ -58,11 +58,11 @@ So that everyone can live their own life, on their own terms.`,
 
   societies: [
     { when: "Present", title: "Korean Sarcopenia Physical Therapy Subcommittee Society", text: "Director of Education" },
+    { when: "2023.10 – 2026.05", title: "Korean Sarcopenia Physical Therapy Research Group (now the Subcommittee Society)", text: "Chair, Special Committee on Exercise" },
     { when: "2024.03 – present", title: "Korean Arts Medicine Association (KAMA)", text: "Secretary" },
     { when: "2024.03 – present", title: "Korean Council of Physical Therapists in Elderly Care Facilities", text: "Head of the Gyeongsang branch" },
     { when: "2024.03 – present", title: "Busan Therapy Association", text: "Secretary General" },
     { when: "2024.01 – present", title: "Korea Physical Therapy Association, Gyeongnam Branch", text: "Director of Academic Affairs" },
-    { when: "2023.10 – present", title: "Korean Society of Sarcopenia Physical Therapy", text: "Chair, Special Committee on Exercise" },
   ],
 
   past: [
@@ -71,7 +71,6 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2025.01 – 2025.12", title: "Dankook University Hospital", text: "Researcher, AI-based automated toileting care robot" },
     { when: "2024.03 – 2025.02", title: "Gagopa Integrated Senior Welfare Center", text: "Physical therapist" },
     { when: "2021.03 – 2023.02", title: "Severance Rehabilitation Hospital, Yonsei University Health System", text: "Physical therapist" },
-    { when: "2019.02 – 2021.02", title: "Korea Physical Therapy Association, Gyeongnam Branch", text: "Head of Academic Affairs" },
   ],
 
   education: [
