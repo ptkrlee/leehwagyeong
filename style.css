@@ -131,3 +131,4 @@ input,select{height:52px}
 select{padding-inline:10px}
 .cv{margin-top:24px}
 @media(min-width:1081px) and (max-width:1240px){.duo{--h:min(600px,max(526px,round(down,calc((100vh - 63px)*.94),1px)))}}
+.trap{display:none}

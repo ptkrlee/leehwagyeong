@@ -63,21 +63,45 @@ if (CONTENT.photo) {
 
 const kind = document.getElementById("kind");
 [...CONTENT.services.map((s) => s.title), EN ? "Other" : "기타"].forEach((t) => kind.add(new Option(t)));
+// 구글 앱스 스크립트 웹 앱 주소. 비어 있으면 방문자의 이메일 창을 여는 방식으로 동작
+const FORM_URL = "";
 const form = document.getElementById("form");
+const note = document.getElementById("status");
+const send = form.querySelector("button");
+if (FORM_URL) {
+  send.textContent = EN ? "Send" : "보내기";
+  note.textContent = EN ? "Your details are used only to reply to you." : "적어 주신 연락처는 회신하는 데만 씁니다.";
+}
 if (!CONTENT.email) {
   form.querySelector("button").disabled = true;
   document.getElementById("status").textContent = EN ? "The contact address is not ready yet." : "제안을 받을 이메일을 준비 중입니다.";
 }
-form.addEventListener("submit", (e) => {
+form.addEventListener("submit", async (e) => {
   e.preventDefault();
   // 빈칸(띄어쓰기)만 적은 항목은 보내지 않음
-  const empty = [...form.querySelectorAll("input, textarea")].find((el) => !el.value.trim());
+  const empty = [...form.querySelectorAll("[required]")].find((el) => !el.value.trim());
   if (empty) {
     empty.value = "";
     empty.reportValidity();
     return;
   }
   const d = new FormData(form);
+  if (FORM_URL) {
+    const label = send.textContent;
+    send.disabled = true;
+    send.textContent = EN ? "Sending…" : "보내는 중…";
+    try {
+      const res = await fetch(FORM_URL, { method: "POST", body: new URLSearchParams(d) });
+      if (!(await res.json()).ok) throw new Error();
+      form.reset();
+      note.textContent = EN ? "Thank you. Your message has been sent." : "잘 전달되었습니다. 확인 후 회신드리겠습니다.";
+    } catch {
+      note.textContent = EN ? `The message could not be sent. Please write to ${CONTENT.email}.` : `보내지 못했습니다. ${CONTENT.email}으로 메일을 보내 주세요.`;
+    }
+    send.disabled = false;
+    send.textContent = label;
+    return;
+  }
   const rows = EN
     ? [["Name and organization", "from"], ["Phone", "phone"], ["Email", "email"], ["Type of request", "kind"]]
     : [["성함과 소속", "from"], ["연락처", "phone"], ["회신받을 이메일", "email"], ["제안 종류", "kind"]];
