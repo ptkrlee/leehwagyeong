@@ -88,7 +88,7 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2016, 2020", title: "Sports Instructor for All, Level 2 (Bodybuilding, Taekwondo)", text: "Korea Sports Promotion Foundation" },
     { when: "2022", title: "Adult and Child First Aid, Bloodborne Pathogens, Oxygen Administration, Workplace CPR/AED", text: "First Response Training International" },
     { when: "2022", title: "Youth Sports Instructor (Bodybuilding)", text: "Korea Sports Promotion Foundation" },
-    { when: "", title: "Taekwondo, 5th Dan Black Belt", text: "" },
+    { when: "2020", title: "Taekwondo, 5th Dan Black Belt", text: "Kukkiwon" },
     { when: "2020", title: "International Taekwondo Master, 3rd Class", text: "Kukkiwon" },
     { when: "2020", title: "Brain Yoga Instructor, Level 1", text: "Korea Therapy Association" },
     { when: "2020", title: "Physio Pilates Instructor, Level 2", text: "Korea Anti-Aging Association" },
@@ -156,7 +156,6 @@ So that everyone can live their own life, on their own terms.`,
 
   patents: [
     { when: "2026.06", title: "Method and Apparatus for Predicting Worker Fatigue and Fall Risk Based on Artificial Intelligence Video Analysis", text: "Co-inventor. Korean application no. 10-2026-0110544, allowed 2026.12" },
-    { when: "2026.03", title: "Sports Tape Including Microcapsules Containing Liquefied Magnesium Chloride Composition", text: "Co-inventor. Korean application no. 10-2026-0048556" },
     { when: "2025.11", title: "Method and Apparatus for Providing Elderly Monitoring and Chart Generation Service Using AI Model-Based Video Analysis", text: "Co-inventor. Korean application no. 10-2025-0176711, allowed 2026.12" },
   ],
 
