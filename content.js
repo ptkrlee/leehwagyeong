@@ -85,7 +85,7 @@ const CONTENT = {
     { when: "2024.01 ~ 현재", title: "대한물리치료사협회 경남지부", text: "학술이사" },
   ],
 
-  // 왼쪽 여백에서 0부터 올라가는 숫자. n에 숫자를 직접 적거나, count에 목록 이름을 적으면 그 목록의 개수를 셈
+  // 왼쪽 여백에서 0부터 올라가는 숫자. n에 숫자를 직접 적거나, count에 목록 이름을 적으면 그 목록의 개수를 셈. 연도는 year: true
   stats: {
     career: [
       { n: 1049, unit: "시간", label: "인증받은 봉사시간" },
@@ -100,7 +100,7 @@ const CONTENT = {
       { n: 3, unit: "건", label: "특허 출원" },
     ],
     lectures: [
-      { count: ["lectures", "lecturesEarly"], unit: "건", label: "강연과 교육" },
+      { n: 2014, year: true, unit: "년부터", label: "이어온 강연과 교육" },
       { count: ["programs"], unit: "건", label: "프로그램 개발과 콘텐츠" },
     ],
   },

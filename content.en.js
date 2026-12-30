@@ -222,7 +222,7 @@ So that everyone can live their own life, on their own terms.`,
       { n: 3, label: "Patent applications" },
     ],
     lectures: [
-      { count: ["lectures", "lecturesEarly"], label: "Talks and courses" },
+      { n: 2014, year: true, before: "Since", label: "Giving talks and courses" },
       { count: ["programs"], label: "Programs and content" },
     ],
   },

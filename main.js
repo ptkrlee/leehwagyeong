@@ -59,6 +59,7 @@ document.querySelectorAll("[data-list]").forEach((box) => {
 });
 
 // 숫자: 화면에 들어오면 0부터 올라감
+const digits = (n, year) => (year ? String(n) : n.toLocaleString("en-US"));
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const countUp = new IntersectionObserver((entries) => {
   for (const { isIntersecting, target } of entries) {
@@ -70,7 +71,7 @@ const countUp = new IntersectionObserver((entries) => {
     const step = (now) => {
       start ??= now;
       const t = Math.min((now - start) / time, 1);
-      target.textContent = Math.round(end * (1 - (1 - t) ** 3)).toLocaleString("en-US");
+      target.textContent = digits(Math.round(end * (1 - (1 - t) ** 3)), target.dataset.year);
       if (t < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
@@ -81,11 +82,13 @@ document.querySelectorAll("[data-stats]").forEach((box) => {
     const n = s.n ?? s.count.reduce((sum, list) => sum + CONTENT[list].filter((i) => show(i.title)).length, 0);
     const p = make("p", "", "stat");
     const value = make("span", "", "value");
-    const num = make("b", still ? n.toLocaleString("en-US") : "0");
+    const num = make("b", still ? digits(n, s.year) : "0");
     num.dataset.n = n;
+    if (s.year) num.dataset.year = "1";
     // 화면을 읽어주는 프로그램에는 최종 숫자만 전달
     value.setAttribute("role", "text");
-    value.setAttribute("aria-label", `${n.toLocaleString("en-US")}${EN ? " " : ""}${s.unit || ""}`.trim());
+    value.setAttribute("aria-label", `${s.before || ""} ${digits(n, s.year)}${EN ? " " : ""}${s.unit || ""}`.trim());
+    if (s.before) value.append(make("span", s.before, "before"));
     value.append(num);
     if (s.unit) value.append(make("span", s.unit, "unit"));
     p.append(value, make("span", s.label, "label"));
