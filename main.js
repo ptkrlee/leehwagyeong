@@ -64,7 +64,7 @@ if (CONTENT.photo) {
 const kind = document.getElementById("kind");
 [...CONTENT.services.map((s) => s.title), EN ? "Other" : "기타"].forEach((t) => kind.add(new Option(t)));
 // 구글 앱스 스크립트 웹 앱 주소. 비어 있으면 방문자의 이메일 창을 여는 방식으로 동작
-const FORM_URL = "";
+const FORM_URL = "https://script.google.com/macros/s/AKfycby9SYlP_PXO6S8FTndvjO12eAsF61ZRDcyTLmkCMemBAeLicfWbVvA7uoDhyOBQXn5UZQ/exec";
 const form = document.getElementById("form");
 const note = document.getElementById("status");
 const send = form.querySelector("button");
