@@ -2,6 +2,7 @@
 // 실행: node tools/make-cv.js <Pretendard 글꼴 폴더>   (playwright 필요)
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const { chromium } = require("playwright");
+const { html: fmt } = require("../format.js");
 const root = path.join(__dirname, ".."), fonts = path.resolve(process.argv[2]);
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
@@ -16,7 +17,7 @@ const T = {
   await Promise.all(Object.entries(T).map(async ([lang, t]) => {
     const C = vm.runInNewContext(read(t.src) + ";CONTENT");
     const blank = (x) => !x || /^\s*\[[\s\S]*\]\s*$/.test(x);
-    const row = (i) => `<div class="r"><p class="w">${esc(i.when || "")}</p><div><b>${esc(i.title)}</b>${blank(i.text) ? "" : `<p>${esc(i.text)}</p>`}${/doi\.org/.test(i.link || "") ? `<p><a href="${esc(i.link)}">${esc(i.link)}</a></p>` : ""}</div></div>`;
+    const row = (i) => `<div class="r"><p class="w">${i.when ? fmt(i.when) : ""}</p><div><b>${fmt(i.title)}</b>${blank(i.text) ? "" : `<p>${fmt(i.text)}</p>`}${/doi\.org/.test(i.link || "") ? `<p><a href="${esc(i.link)}">${esc(i.link)}</a></p>` : ""}</div></div>`;
     const list = Object.entries(t.heads).map(([k, h]) => {
       const rows = C[k].filter((i) => !blank(i.title)).map(row);
       return `<section><div class="k"><h2>${h}</h2>${rows[0]}</div>${rows.slice(1).join("")}</section>`;
@@ -27,8 +28,8 @@ const T = {
 header{border-bottom:1.5pt solid #0b0b0d;padding-bottom:12pt}h1{font-size:25pt;line-height:1.2;font-weight:700}h1 i{display:inline-block;width:5pt;height:5pt;border-radius:50%;background:#e5007d;margin-left:3pt}
 .s{color:#555863;font-size:11pt}.ro{margin-top:9pt;font-weight:600}.c{margin-top:3pt}a{color:inherit;text-decoration:none}
 section{margin-top:17pt}h2{font-size:12pt;font-weight:700;color:#101426;border-bottom:.6pt solid #c9ccd6;padding-bottom:3pt;margin-bottom:6pt}
-.k,.r{break-inside:avoid}.r{display:grid;grid-template-columns:${lang === "ko" ? "104pt" : "112pt"} 1fr;gap:10pt;padding:2.6pt 0}.w{color:#555863;font-variant-numeric:tabular-nums}.r b{font-weight:600}.r div p{color:#454854}</style>
-<header><h1>${t.name}<i></i></h1><p class="s">${t.sub}</p><p class="ro">${C.roles.map((r) => esc(r.title)).join(" &nbsp;|&nbsp; ")}</p><p class="c"><a href="mailto:${C.email}">${C.email}</a> &nbsp;|&nbsp; <a href="${t.url}">${t.url.replace("https://", "")}</a></p></header>
+.k,.r{break-inside:avoid}.r{display:grid;grid-template-columns:${lang === "ko" ? "104pt" : "112pt"} 1fr;gap:10pt;padding:2.6pt 0}.w{color:#555863;font-variant-numeric:tabular-nums}.r b{font-weight:600}.r div p{color:#454854}.ln{display:block;text-wrap:pretty}.seg{display:inline-block}.nb{white-space:nowrap}b .ln{text-wrap:balance}b .ln+.ln{font-weight:400}sup{font-size:.62em;line-height:0;vertical-align:baseline;position:relative;top:-.52em}.li{position:relative;padding-left:9pt}.li::before{content:"";position:absolute;left:1pt;top:.68em;width:2.6pt;height:2.6pt;border-radius:50%;background:#e5007d}</style>
+<header><h1>${t.name}<i></i></h1><p class="s">${t.sub}</p><p class="ro">${C.roles.map((r) => `<span class="nb">${esc(r.title)}</span>`).join(" &nbsp;|&nbsp; ")}</p><p class="c"><a href="mailto:${C.email}">${C.email}</a> &nbsp;|&nbsp; <a href="${t.url}">${t.url.replace("https://", "")}</a></p></header>
 <section><h2>${t.field}</h2>${C.expertise.map((e) => row({ when: "", ...e })).join("").replace(/<p class="w"><\/p>/g, "").replace(/class="r"/g, 'class="r" style="display:block"')}</section>${list}</html>`;
     const page = await browser.newPage();
     await page.setContent(html);

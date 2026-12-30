@@ -3,7 +3,8 @@ const EN = document.documentElement.lang === "en";
 const isBlank = (t) => /^\s*\[[\s\S]*\]\s*$/.test(t || "");
 const make = (tag, text, cls) => {
   const el = document.createElement(tag);
-  el.textContent = text;
+  if (tag === "span" || tag === "b") el.textContent = text;
+  else el.innerHTML = FORMAT.html(text);
   if (cls) el.classList.add(cls);
   if (isBlank(text)) el.classList.add("blank");
   return el;
@@ -38,7 +39,7 @@ document.querySelectorAll("[data-list]").forEach((box) => {
         link.target = "_blank";
         link.rel = "noopener";
       }
-      link.setAttribute("aria-label", `${item.title}, ${label}${post ? "" : EN ? " (new window)" : " (새 창)"}`);
+      link.setAttribute("aria-label", `${FORMAT.plain(item.title)}, ${label}${post ? "" : EN ? " (new window)" : " (새 창)"}`);
       a.append(link);
     }
     if (show(item.body)) {

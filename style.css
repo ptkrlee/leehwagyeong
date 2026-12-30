@@ -91,7 +91,7 @@ h1{font-size:clamp(3.4rem,6.6vw,5.6rem)}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .faces img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .faces h3{font:600 1.45rem var(--serif);margin-top:20px}
-.faces h3::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--magenta);margin-left:4px}
+.faces h3 .ln::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--magenta);margin-left:4px}
 .faces .text{color:var(--soft);margin-top:6px}
 @media(max-width:760px){.faces{grid-template-columns:1fr;gap:44px}}
 @media(max-width:385px){nav a{font-size:.8rem;letter-spacing:-.02em}:lang(en) nav a{font-size:.7rem}}
@@ -184,3 +184,19 @@ select{padding-inline:10px}
 .shots img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);margin-bottom:20px}
 .shots .text{margin-top:6px}
 .shots .link{justify-self:start;margin-top:14px}
+/* 줄바꿈: \n은 새 줄(.ln), |는 먼저 끊을 자리(.seg). 규칙은 format.js */
+h1,h2,h3,h4,.slogan,.base,.stat .label{text-wrap:balance}
+p,li,figcaption,.ln{text-wrap:pretty}
+.ln{display:block}
+.seg{display:inline-block}
+.nb{white-space:nowrap}
+sup{font-size:.62em;line-height:0;vertical-align:baseline;position:relative;top:-.52em;margin-left:.03em}
+h3 .ln+.ln,h4 .ln+.ln{font-weight:400}
+.rows .text .ln:first-child{color:#33353d}
+.rows .text .ln+.ln{margin-top:2px}
+.li{position:relative;padding-left:1em}
+.li::before{content:"";position:absolute;left:.15em;top:.72em;width:4px;height:4px;border-radius:50%;background:var(--magenta)}
+.rows .when{grid-row:1/span 3}
+.fields .text .ln:first-child{color:var(--white);font-weight:600;margin-bottom:8px}
+.shots .ln:first-child{color:var(--black)}
+.rows .text{margin-top:3px}
