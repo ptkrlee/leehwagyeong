@@ -208,7 +208,11 @@ So that everyone can live their own life, on their own terms.`,
     { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Therapy Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/" },
   ],
 
-  journal: [],
+  journal: [
+    { no: "1", when: "2026.12.31", title: "Why Does the Same Ten Metres Feel Longer After Leaving the Hospital?",
+      text: "Staying home today because you want to, and staying home because you want to go out but are worried about making it back, are two entirely different days.",
+      photo: "images/journal-hospital-home.webp", alt: "Illustration of walking in a hospital corridor beside walking near home", link: "journal/10-meters-en.html" },
+  ],
 
   services: [
     { title: "Lectures", text: "Talks on healthy aging, sarcopenia, integrated care and musicians' health" },
