@@ -76,9 +76,9 @@ footer{background:var(--black);color:#b9bac4;font-size:.95rem;padding-block:28px
 
 .hero{--d:#14151B;--l:#EEF0F2;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--d) 50%,var(--l) 50%)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;min-height:clamp(560px,calc(100vh - 63px),760px);align-items:center;padding-block:48px}
-/* 사진의 옷 경계(가로 44.86%)를 화면 한가운데에 맞춤 */
+/* 사진의 옷 경계(가로 52.58%)를 화면 한가운데에 맞춤 */
 /* 크기를 정수로 맞춰야 얼굴이 또렷함 */
-.duo{--h:min(714px,max(526px,round(down,calc((100vh - 63px)*.94),1px)));position:absolute;bottom:0;height:var(--h);width:auto;left:calc(50% - round(var(--h)*.3724,1px))}
+.duo{--h:min(714px,max(526px,round(down,calc((100vh - 63px)*.94),1px)));position:absolute;bottom:0;height:var(--h);width:auto;left:calc(50% - round(var(--h)*.4332,1px))}
 .dark{max-width:300px}
 .light{color:var(--black);justify-self:end;width:250px}
 h1{font-size:clamp(3.4rem,6.6vw,5.6rem)}
@@ -108,7 +108,7 @@ header nav{margin-left:auto}
 @media(max-width:760px){:lang(en) .slogan br,:lang(en) .intro br{display:none}}
 @media(max-width:1080px){.dark{max-width:230px}.light{width:215px}.duo{--h:500px}}
 @media(max-width:860px){.hero{background:none}
-.duo{position:static;display:block;height:auto;width:100%;transform:none;aspect-ratio:1/1.02;object-fit:contain;object-position:50% 100%;background:linear-gradient(90deg,var(--d) 45.65%,var(--l) 45.65%)}
+.duo{position:static;display:block;height:auto;width:100%;transform:none;aspect-ratio:1/1.02;object-fit:contain;object-position:50% 100%;background:linear-gradient(90deg,var(--d) 52.09%,var(--l) 52.09%)}
 .hero .wrap{display:block;min-height:0;padding:0;max-width:none}
 .dark,.light{justify-self:stretch;max-width:none;width:auto;padding:36px 24px 44px}
 .dark{background:var(--d)}.light{background:var(--l)}
@@ -130,3 +130,4 @@ input,select{height:52px}
 @media(max-width:480px){.pair{grid-template-columns:1fr}}
 select{padding-inline:10px}
 .cv{margin-top:24px}
+@media(min-width:1081px) and (max-width:1240px){.duo{--h:min(600px,max(526px,round(down,calc((100vh - 63px)*.94),1px)))}}
