@@ -41,10 +41,10 @@ So that everyone can live their own life, on their own terms.`,
   expertise: [
     { title: "Healthy Aging", color: "#008765",
       text: "Geriatric rehabilitation, sarcopenia and integrated community care. I help people stay on their feet and keep living in the place they call home." },
-    { title: "Performing Arts Medicine", color: "#E5162B",
-      text: "Musicians' health and playing-related musculoskeletal disorders. I study the body that lets people keep making the music they love." },
     { title: "Digital Health", color: "#0047C7",
       text: "AI-based care, motion analysis and technology commercialization. I connect technology and rehabilitation so that daily life does not break down without warning." },
+    { title: "Performing Arts Medicine", color: "#E5162B",
+      text: "Musicians' health and playing-related musculoskeletal disorders. I study the body that lets people keep making the music they love." },
   ],
 
   career: [

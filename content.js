@@ -59,10 +59,10 @@ const CONTENT = {
   expertise: [
     { title: "건강한 노화", en: "Healthy Aging", color: "#008765",
       text: "노인재활, 근감소증, 지역사회 통합돌봄. 나이가 들어도 살던 곳에서 자신의 발로 걸으며 생활을 이어가도록 돕습니다." },
-    { title: "예술의학", en: "Performing Arts Medicine", color: "#E5162B",
-      text: "연주자의 건강과 연주 관련 근골격계 질환. 사랑하는 음악을 오래 계속할 수 있는 몸을 연구합니다." },
     { title: "디지털 헬스케어", en: "Digital Health", color: "#0047C7",
       text: "AI 기반 돌봄, 동작 분석, 기술사업화. 일상이 예기치 않게 무너지지 않도록 기술과 재활을 연결합니다." },
+    { title: "예술의학", en: "Performing Arts Medicine", color: "#E5162B",
+      text: "연주자의 건강과 연주 관련 근골격계 질환. 사랑하는 음악을 오래 계속할 수 있는 몸을 연구합니다." },
   ],
 
   // 현재 하는 일. { } 한 묶음이 한 칸

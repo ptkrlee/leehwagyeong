@@ -39,7 +39,7 @@ h3{font-size:1.2rem;font-weight:650;line-height:1.5}
 .prose p{white-space:pre-line;max-width:36em}
 .prose p+p{margin-top:1.4em}
 .prose p:first-child,.prose p:last-child{font:400 1.2rem/1.9 var(--serif)}
-.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:44px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px;margin-top:44px}
 .fields article{border-top:4px solid var(--mark);padding-top:20px}
 .fields h3{font:600 1.5rem var(--serif)}
 .fields .text{color:#c9cad4;margin-top:14px}
