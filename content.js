@@ -96,8 +96,8 @@ const CONTENT = {
     papers: [
       { count: ["papers"], unit: "편", label: "주요 논문" },
       { count: ["research"], unit: "건", label: "연구사업 참여" },
-      { n: 4, unit: "권", label: "저서(공저)" },
-      { n: 3, unit: "건", label: "특허 출원" },
+      { count: ["books"], unit: "권", label: "저서(공저)" },
+      { count: ["patents"], unit: "건", label: "특허 출원" },
     ],
     lectures: [
       { n: 2014, year: true, unit: "년부터", label: "이어온 강연과 교육" },
@@ -131,6 +131,7 @@ const CONTENT = {
     { when: "2016, 2020", title: "2급 생활스포츠지도사 (보디빌딩, 태권도)", text: "국민체육진흥공단" },
     { when: "2022", title: "성인 및 아동 응급처치, 혈액매개감염관리, 산소처치, 업무현장 CPR/AED", text: "First Response Training International" },
     { when: "2022", title: "유소년스포츠지도사 (보디빌딩)", text: "국민체육진흥공단" },
+    { when: "", title: "태권도 5단", text: "" },
     { when: "2020", title: "국제 태권도 사범 3급", text: "국기원" },
     { when: "2020", title: "브레인요가 지도사 1급", text: "한국치유협회" },
     { when: "2020", title: "피지오필라테스 지도사 2급", text: "한국항노화협회" },
@@ -192,13 +193,19 @@ const CONTENT = {
     { when: "2023.11", title: "Effects of Rib Cage Mobilization with Pectoralis Major Stretching on Vital Capacity for Rounded Shoulder Patients", text: "International Conference of KSIM" },
   ],
 
-  // 저서(모두 공저)와 특허
+  // 저서(모두 공저)
   books: [
     { when: "2026.09", title: "노쇠 예방을 위한 건강 운동 가이드북", text: "공저, 도서출판 의학서원. 수원특례시 권선구보건소, 대한물리치료사협회, 대한근감소증물리치료분과학회" },
     { when: "2025", title: "한 권으로 완성되는 메타인지 학습서 물리치료사 의료관계법규", text: "공저, 수인메디컬" },
     { when: "2023", title: "아쿠아테라피", text: "공저, 한국치유협회" },
     { when: "2023", title: "브레인요가: 스스로 회복하는 힘을 기르는 뇌건강, 나에게 주는 이완과 휴식", text: "공저, 한국치유협회" },
-    { when: "2025 ~ 2026", title: "특허 출원 3건", text: "공동 발명" },
+  ],
+
+  // 특허(발명자로 참여). when은 출원한 달. 등록번호가 나오면 text를 "특허 제10-0000000호"로 바꿈
+  patents: [
+    { when: "2026.06", title: "인공지능 영상분석 기반 작업자 피로도 및 낙상위험 예측 방법 및 장치", text: "공동 발명. 출원번호 10-2026-0110544, 2026.12 등록 결정" },
+    { when: "2026.03", title: "염화마그네슘 액화 조성물을 내포하는 미세캡슐을 포함하는 스포츠 테이프", text: "공동 발명. 출원번호 10-2026-0048556" },
+    { when: "2025.11", title: "인공지능 모델 기반 영상 분석을 이용한 노인 모니터링 및 차트 생성 서비스 제공 방법 및 장치", text: "공동 발명. 출원번호 10-2025-0176711, 2026.12 등록 결정" },
   ],
 
   // 강연과 교육: 새 강연은 맨 위에 한 줄 추가
@@ -259,10 +266,12 @@ const CONTENT = {
     { when: "2011.10 ~ 11", title: "베트남 해외봉사", text: "박장 지역" },
   ],
 
-  // 직접 만든 서비스. link에 주소를 적으면 바로가기가 생깁니다
+  // 직접 만든 서비스. link는 바로가기 주소, photo는 첫 화면 캡처
   projects: [
-    { title: "PTcare", text: "방문운동 평가와 기록을 한곳에서 관리하는 플랫폼. BBS, MBI, MoCA와 신체기능 평가를 대상자와 회차별로 이어서 기록합니다.", link: "https://www.ptcarenote.kr/" },
-    { title: "오륙도 안전걷기로드", text: "부산치유협회가 운영하는 해안길 걷기 체험의 안내와 신청 사이트. 테이핑, 바른자세 걷기, 자가회복 프로그램을 소개합니다.", link: "https://safetyroad.vercel.app/" },
+    { title: "PTcare", text: "방문운동 평가와 기록을 한곳에서 관리하는 플랫폼. BBS, MBI, MoCA와 신체기능 평가를 대상자와 회차별로 이어서 기록합니다.", link: "https://www.ptcarenote.kr/",
+      photo: "images/service-ptcare.webp", alt: "PTcare 첫 화면" },
+    { title: "오륙도 안전걷기로드", text: "부산치유협회가 운영하는 해안길 걷기 체험의 안내와 신청 사이트. 테이핑, 바른자세 걷기, 자가회복 프로그램을 소개합니다.", link: "https://safetyroad.vercel.app/",
+      photo: "images/service-safetyroad.webp", alt: "오륙도 안전걷기로드 첫 화면" },
   ],
 
   // 보통의 일상 시리즈: 새 회차는 맨 위에 한 묶음 추가. 글은 journal 폴더에 페이지로 둡니다

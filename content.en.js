@@ -88,6 +88,7 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2016, 2020", title: "Sports Instructor for All, Level 2 (Bodybuilding, Taekwondo)", text: "Korea Sports Promotion Foundation" },
     { when: "2022", title: "Adult and Child First Aid, Bloodborne Pathogens, Oxygen Administration, Workplace CPR/AED", text: "First Response Training International" },
     { when: "2022", title: "Youth Sports Instructor (Bodybuilding)", text: "Korea Sports Promotion Foundation" },
+    { when: "", title: "Taekwondo, 5th Dan Black Belt", text: "" },
     { when: "2020", title: "International Taekwondo Master, 3rd Class", text: "Kukkiwon" },
     { when: "2020", title: "Brain Yoga Instructor, Level 1", text: "Korea Therapy Association" },
     { when: "2020", title: "Physio Pilates Instructor, Level 2", text: "Korea Anti-Aging Association" },
@@ -151,7 +152,12 @@ So that everyone can live their own life, on their own terms.`,
     { when: "2025", title: "Medical Law for Physical Therapists: A Metacognitive Study Guide", text: "Co-author, in Korean" },
     { when: "2023", title: "Aqua Therapy", text: "Co-author, in Korean. Korea Therapy Association" },
     { when: "2023", title: "Brain Yoga", text: "Co-author, in Korean. Korea Therapy Association" },
-    { when: "2025 – 2026", title: "Three patent applications", text: "Co-inventor" },
+  ],
+
+  patents: [
+    { when: "2026.06", title: "Method and Apparatus for Predicting Worker Fatigue and Fall Risk Based on Artificial Intelligence Video Analysis", text: "Co-inventor. Korean application no. 10-2026-0110544, allowed 2026.12" },
+    { when: "2026.03", title: "Sports Tape Including Microcapsules Containing Liquefied Magnesium Chloride Composition", text: "Co-inventor. Korean application no. 10-2026-0048556" },
+    { when: "2025.11", title: "Method and Apparatus for Providing Elderly Monitoring and Chart Generation Service Using AI Model-Based Video Analysis", text: "Co-inventor. Korean application no. 10-2025-0176711, allowed 2026.12" },
   ],
 
   lectures: [
@@ -209,8 +215,10 @@ So that everyone can live their own life, on their own terms.`,
   ],
 
   projects: [
-    { title: "PTcare", text: "A platform for managing home-visit exercise assessments and records in one place. It tracks BBS, MBI, MoCA and physical function tests by client and session. In Korean.", link: "https://www.ptcarenote.kr/" },
-    { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Therapy Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/" },
+    { title: "PTcare", text: "A platform for managing home-visit exercise assessments and records in one place. It tracks BBS, MBI, MoCA and physical function tests by client and session. In Korean.", link: "https://www.ptcarenote.kr/",
+      photo: "images/service-ptcare.webp", alt: "PTcare start page" },
+    { title: "Oryukdo Safe Walking Road", text: "Information and sign-up site for coastal walking sessions run by the Busan Therapy Association, covering taping, posture and walking, and self-recovery. In Korean.", link: "https://safetyroad.vercel.app/",
+      photo: "images/service-safetyroad.webp", alt: "Oryukdo Safe Walking Road start page" },
   ],
 
   stats: {
@@ -223,8 +231,8 @@ So that everyone can live their own life, on their own terms.`,
     papers: [
       { count: ["papers"], label: "Selected papers" },
       { count: ["research"], label: "Research projects" },
-      { n: 4, label: "Books (co-author)" },
-      { n: 3, label: "Patent applications" },
+      { count: ["books"], label: "Books (co-author)" },
+      { count: ["patents"], label: "Patent applications" },
     ],
     lectures: [
       { n: 2014, year: true, before: "Since", label: "Giving talks and courses" },

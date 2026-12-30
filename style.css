@@ -178,3 +178,9 @@ select{padding-inline:10px}
 .stat .label{color:var(--soft);font-size:.98rem;line-height:1.5}
 @media(max-width:760px){.side{position:static}.stats{margin-top:28px}}
 @media(max-height:640px){.side{position:static}}
+/* 직접 만든 서비스: 첫 화면 캡처와 함께 가로로 */
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin:40px 0 -48px}
+.shots article{display:grid;grid-template-rows:subgrid;grid-row:span 4;padding-bottom:48px}
+.shots img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);margin-bottom:20px}
+.shots .text{margin-top:6px}
+.shots .link{justify-self:start;margin-top:14px}

@@ -7,9 +7,9 @@ const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const T = {
   ko: { src: "content.js", out: "Hwa-Gyeong-Lee-CV-ko.pdf", url: "https://leehwagyeong.kr", name: "이화경", sub: "Hwa Gyeong Lee, PT, Ph.D.", cv: "이력서", field: "전문 분야",
-    heads: { career: "현재", societies: "학회와 협회", past: "지난 경력", education: "학력", licenses: "자격", awards: "수상", papers: "주요 논문", research: "연구사업 참여", talks: "국제학술대회 발표", books: "저서와 특허", lectures: "주요 강연", lecturesEarly: "2022년 이전 강연", programs: "프로그램 개발과 콘텐츠", volunteer: "봉사와 국제 활동" } },
+    heads: { career: "현재", societies: "학회와 협회", past: "지난 경력", education: "학력", licenses: "자격", awards: "수상", papers: "주요 논문", research: "연구사업 참여", talks: "국제학술대회 발표", books: "저서", patents: "특허", lectures: "주요 강연", lecturesEarly: "2022년 이전 강연", programs: "프로그램 개발과 콘텐츠", volunteer: "봉사와 국제 활동" } },
   en: { src: "content.en.js", out: "Hwa-Gyeong-Lee-CV-en.pdf", url: "https://leehwagyeong.kr/en", name: "Hwa Gyeong Lee", sub: "PT, Ph.D.", cv: "Curriculum Vitae", field: "Areas of expertise",
-    heads: { career: "Current positions", societies: "Professional societies", past: "Previous positions", education: "Education", licenses: "Licenses and certifications", awards: "Awards", papers: "Selected publications", research: "Research projects", talks: "Conference presentations", books: "Books and patents", lectures: "Selected lectures", lecturesEarly: "Lectures before 2022", programs: "Programs and content", volunteer: "Volunteering and international activities" } },
+    heads: { career: "Current positions", societies: "Professional societies", past: "Previous positions", education: "Education", licenses: "Licenses and certifications", awards: "Awards", papers: "Selected publications", research: "Research projects", talks: "Conference presentations", books: "Books", patents: "Patents", lectures: "Selected lectures", lecturesEarly: "Lectures before 2022", programs: "Programs and content", volunteer: "Volunteering and international activities" } },
 };
 (async () => {
   const browser = await chromium.launch();
