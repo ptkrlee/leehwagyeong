@@ -164,3 +164,16 @@ select{padding-inline:10px}
 .episodes h3{font:600 clamp(1.3rem,2.4vw,1.7rem)/1.5 var(--serif);margin-block:6px 12px;text-wrap:balance}
 .episodes .link{justify-self:start;align-self:start;margin-top:18px}
 @media(max-width:760px){.episodes article{grid-template-columns:1fr}.episodes article>*,.episodes img{grid-column:1;grid-row:auto}.episodes img{margin-bottom:18px}}
+/* 왼쪽 숫자: 오른쪽 목록을 내려도 따라옴 */
+.side{align-self:start;position:sticky;top:6.5rem}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px;margin-top:40px}
+.stat{display:grid;align-content:start}
+.stat:first-child{grid-column:1/-1}
+.stat .value{white-space:nowrap}
+.stat b{font:600 2.7rem/1.15 var(--latin);letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-left:-.035em}
+.stat b[data-n^="1"]{margin-left:-.11em}
+.stat:first-child b{font-size:clamp(3.4rem,6.4vw,5rem);color:var(--magenta)}
+.unit{font-weight:600;margin-left:.3em}
+.stat .label{color:var(--soft);font-size:.98rem;line-height:1.5}
+@media(max-width:760px){.side{position:static}.stats{margin-top:28px}}
+@media(max-height:640px){.side{position:static}}

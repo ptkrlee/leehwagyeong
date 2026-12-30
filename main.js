@@ -58,6 +58,42 @@ document.querySelectorAll("[data-list]").forEach((box) => {
   }
 });
 
+// 숫자: 화면에 들어오면 0부터 올라감
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const countUp = new IntersectionObserver((entries) => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) continue;
+    countUp.unobserve(target);
+    const end = Number(target.dataset.n);
+    const time = 1100 + Math.min(end, 1000) * 0.9;
+    let start;
+    const step = (now) => {
+      start ??= now;
+      const t = Math.min((now - start) / time, 1);
+      target.textContent = Math.round(end * (1 - (1 - t) ** 3)).toLocaleString("en-US");
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+}, { threshold: 0.6 });
+document.querySelectorAll("[data-stats]").forEach((box) => {
+  for (const s of CONTENT.stats[box.dataset.stats]) {
+    const n = s.n ?? s.count.reduce((sum, list) => sum + CONTENT[list].filter((i) => show(i.title)).length, 0);
+    const p = make("p", "", "stat");
+    const value = make("span", "", "value");
+    const num = make("b", still ? n.toLocaleString("en-US") : "0");
+    num.dataset.n = n;
+    // 화면을 읽어주는 프로그램에는 최종 숫자만 전달
+    value.setAttribute("role", "text");
+    value.setAttribute("aria-label", `${n.toLocaleString("en-US")}${EN ? " " : ""}${s.unit || ""}`.trim());
+    value.append(num);
+    if (s.unit) value.append(make("span", s.unit, "unit"));
+    p.append(value, make("span", s.label, "label"));
+    box.append(p);
+    if (!still) countUp.observe(num);
+  }
+});
+
 paragraphs(document.getElementById("about-text"), CONTENT.about);
 if (CONTENT.photo) {
   const img = document.getElementById("photo");

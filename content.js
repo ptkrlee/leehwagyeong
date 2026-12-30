@@ -85,6 +85,26 @@ const CONTENT = {
     { when: "2024.01 ~ 현재", title: "대한물리치료사협회 경남지부", text: "학술이사" },
   ],
 
+  // 왼쪽 여백에서 0부터 올라가는 숫자. n에 숫자를 직접 적거나, count에 목록 이름을 적으면 그 목록의 개수를 셈
+  stats: {
+    career: [
+      { n: 1049, unit: "시간", label: "인증받은 봉사시간" },
+      { n: 208, unit: "건", label: "자원봉사 참여" },
+      { count: ["licenses"], unit: "개", label: "면허와 자격" },
+      { count: ["awards"], unit: "건", label: "수상과 표창" },
+    ],
+    papers: [
+      { count: ["papers"], unit: "편", label: "주요 논문" },
+      { count: ["research"], unit: "건", label: "연구사업 참여" },
+      { n: 4, unit: "권", label: "저서(공저)" },
+      { n: 3, unit: "건", label: "특허 출원" },
+    ],
+    lectures: [
+      { count: ["lectures", "lecturesEarly"], unit: "건", label: "강연과 교육" },
+      { count: ["programs"], unit: "건", label: "프로그램 개발과 콘텐츠" },
+    ],
+  },
+
   // 지난 경력
   past: [
     { when: "2023.03 ~ 2026년 2학기", title: "경남대학교 물리치료학과", text: "외래교수. 피부물리치료, 재활의학, 근거중심물리치료, 의료법규, 영상진단학, 임상기록" },
