@@ -24,17 +24,21 @@ document.querySelectorAll("[data-list]").forEach((box) => {
       a.append(img);
     }
     if (item.color) a.style.setProperty("--mark", item.color);
+    if (item.no) a.append(make("p", EN ? `Episode ${item.no}` : `${item.no}화`, "no"));
     if (show(item.when)) a.append(make("p", item.when, "when"));
     a.append(make(group ? "h4" : "h3", item.title));
     if (item.en) a.append(make("p", item.en, "en"));
     if (show(item.text)) a.append(make("p", item.text, "text"));
     if (item.link) {
-      const label = box.dataset.list === "papers" ? (EN ? "View article" : "논문 보기") : EN ? "Visit site" : "사이트 열기";
+      const post = box.dataset.list === "journal";
+      const label = post ? (EN ? "Read" : "글 읽기") : box.dataset.list === "papers" ? (EN ? "View article" : "논문 보기") : EN ? "Visit site" : "사이트 열기";
       const link = make("a", label, "link");
       link.href = item.link;
-      link.target = "_blank";
-      link.rel = "noopener";
-      link.setAttribute("aria-label", `${item.title}, ${label} ${EN ? "(new window)" : "(새 창)"}`);
+      if (!post) {
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
+      link.setAttribute("aria-label", `${item.title}, ${label}${post ? "" : EN ? " (new window)" : " (새 창)"}`);
       a.append(link);
     }
     if (show(item.body)) {

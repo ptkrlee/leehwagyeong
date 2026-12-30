@@ -132,3 +132,35 @@ select{padding-inline:10px}
 .cv{margin-top:24px}
 @media(min-width:1081px) and (max-width:1240px){.duo{--h:min(600px,max(526px,round(down,calc((100vh - 63px)*.94),1px)))}}
 .trap{display:none}
+/* 글 페이지 */
+.post article{max-width:calc(36em + 48px);margin:auto;padding:clamp(48px,8vw,96px) 24px}
+.post .series{color:var(--magenta);font-weight:600}
+.post h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.45;letter-spacing:-.02em;margin-block:12px 20px;text-wrap:balance}
+.post .by{color:var(--soft);padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.post article>p+p:not(.by),.move p+p,.move ul+p,.move h3+p{margin-top:1.4em}
+.post figure{margin:44px 0}
+.post figure+p{margin-top:0}
+.post figure img{display:block;width:100%;height:auto}
+.post figcaption{color:var(--soft);font-size:.95rem;margin-top:10px}
+.post .creed{font:400 1.2rem/1.9 var(--serif);text-align:center;margin-block:64px!important}
+.move{border-top:2px solid var(--black);padding-block:32px 0}
+.move .sub{color:var(--soft);margin-bottom:28px}
+.move .series+h2+.sub{margin-top:6px}
+.move h3{margin-top:36px}
+.move ul{padding-left:1.2em;margin:12px 0 0}
+.move li+li{margin-top:6px}
+.move aside{border:1px solid var(--black);padding:20px 24px;margin-top:40px}
+.move aside p{margin-top:4px}
+.post .back{margin-top:56px}
+.post .series a{text-decoration:none}
+.post .series a:hover{text-decoration:underline;text-underline-offset:6px}
+/* 연재 목록 */
+.lead{font:400 1.15rem/1.8 var(--serif);color:var(--soft);margin-top:14px;text-wrap:balance}
+.episodes{margin-top:40px;border-top:2px solid var(--black)}
+.episodes article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 48px;grid-template-rows:auto auto auto auto 1fr;padding-block:32px;border-bottom:1px solid var(--line)}
+.episodes article>*{grid-column:2}
+.episodes img{grid-column:1;grid-row:1/-1;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.episodes .no{font:600 1.5rem/1.4 var(--serif);color:var(--magenta)}
+.episodes h3{font:600 clamp(1.3rem,2.4vw,1.7rem)/1.5 var(--serif);margin-block:6px 12px;text-wrap:balance}
+.episodes .link{justify-self:start;align-self:start;margin-top:18px}
+@media(max-width:760px){.episodes article{grid-template-columns:1fr}.episodes article>*,.episodes img{grid-column:1;grid-row:auto}.episodes img{margin-bottom:18px}}
