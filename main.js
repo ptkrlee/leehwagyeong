@@ -59,6 +59,9 @@ document.querySelectorAll("[data-list]").forEach((box) => {
   }
 });
 
+// 휴대폰 첫 화면: 얼굴 옆의 짧은 직함
+for (const r of CONTENT.roles) if (r.short) document.querySelector(".tags").append(make("p", r.short));
+
 // 숫자: 화면에 들어오면 0부터 올라감
 const digits = (n, year) => (year ? String(n) : n.toLocaleString("en-US"));
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;

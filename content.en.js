@@ -7,10 +7,10 @@ const CONTENT = {
 
   // 첫 화면 오른쪽에 보이는 대표 직함
   roles: [
-    { title: "Director of R&D, PTBRO" },
-    { title: "Founder, Re-Fit Therapy" },
-    { title: "Adjunct Lecturer, Physical Therapy" },
-    { title: "Medical Correspondent, GlobalHumanTimes" },
+    { title: "Director of R&D, PTBRO", short: "R&D Director" },
+    { title: "Executive Director and CMO, |Doctor Therapy Inc.", short: "CMO" },
+    { title: "Adjunct Lecturer, Physical Therapy", short: "Lecturer" },
+    { title: "Medical Correspondent, GlobalHumanTimes", short: "Journalist" },
   ],
 
   identity: [
@@ -49,7 +49,7 @@ So that everyone can live their own life, on their own terms.`,
 
   career: [
     { when: "2026.06 – present", title: "PTBRO, Corporate R&D Center", text: "Director" },
-    { when: "2025.07 – present", title: "Doctor Therapy Inc.", text: "Executive director\nCo-founder and former co-CEO" },
+    { when: "2025.07 – present", title: "Doctor Therapy Inc.", text: "Executive director, |Chief Medical Officer (CMO)\nCo-founder and former co-CEO" },
     { when: "2023.09 – present", title: "Re-Fit Therapy, |Home-Visit Exercise Service Center", text: "Founder and director" },
     { when: "2024.03 – present", title: "Research Institute for Convergence of |Biomedical Science and Technology, |Pusan National University Yangsan Hospital", text: "Researcher\nDepartment of Rehabilitation Medicine" },
     { when: "2023.03 – present", title: "Kyungnam College of Information & Technology, |Department of Physical Therapy", text: "Adjunct lecturer\nIntegumentary physical therapy, |activities of daily living, |hydrotherapy, |medical law, |pathology, |pediatric physical therapy" },

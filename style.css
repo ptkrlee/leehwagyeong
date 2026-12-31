@@ -200,3 +200,12 @@ h3 .ln+.ln,h4 .ln+.ln{font-weight:400}
 .fields .text .ln:first-child{color:var(--white);font-weight:600;margin-bottom:8px}
 .shots .ln:first-child{color:var(--black)}
 .rows .text{margin-top:3px}
+/* 휴대폰 첫 화면: 얼굴 왼쪽에 제목, 오른쪽에 짧은 직함. 사진이 화면 폭에 비례하므로 vw로 맞춤 */
+.tags{display:none}
+@media(max-width:860px){.hero .wrap{position:static}
+.hero h1{position:absolute;left:24px;top:13vw;margin:0;font-size:min(9.6vw,calc(11.6vw - 8.5px));line-height:1.22}
+.hero h1 br{display:inline}
+:lang(en) .hero h1{font-size:min(6.4vw,calc(8.1vw - 8.5px))}
+.dark .slogan{margin-top:20px}
+.tags{display:block;position:absolute;right:24px;left:72.5vw;top:11.5vw;color:var(--black);font-size:max(11.5px,3.35vw);font-weight:600;line-height:1.4;letter-spacing:-.01em}
+.tags p{padding-block:1.9vw;border-bottom:1px solid #c9ccd3;white-space:nowrap}}
