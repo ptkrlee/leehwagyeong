@@ -155,6 +155,7 @@ const CONTENT = {
 
   // 주요 논문
   papers: [
+    { when: "2026.12", title: "Biomechanical Characteristics |and Practice-Related Factors |Associated with Shoulder Pain |in Violinists |with Perceived Fifth Finger Shortness:\nAn Exploratory Cross-Sectional Study", text: "Journal of Clinical Medicine, |16(1), 307 (2027)", link: "https://doi.org/10.3390/jcm0004768029" },
     { when: "2026.12", title: "Effectiveness of Lordotic Curve-Controlled Traction |with or without Rotational Technique |on Lumbar Intervertebral Disc Disease:\nA Randomized Controlled Trial", text: "Medicine, 105(51), e51800", link: "https://doi.org/10.1097/MD.0000000000051800" },
     { when: "2026.11", title: "Resolving Fifth-Digit Discomfort in Violinists:\nAn Ergonomic Approach to Anatomical Limitations", text: "Journal of Hand Therapy, 온라인 선공개, SCI", link: "https://doi.org/10.1016/j.jht.2026.06.012" },
     { when: "2026.06", title: "Effects of 12-Week |Blood Flow Restriction Exercise Program |on Body Composition, |Physical Function, and Balance |in Sarcopenic Older Women", text: "Journal of Therapy, |2(1), 75–81", link: "https://jtw.kr/journal/" },
