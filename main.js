@@ -22,7 +22,16 @@ document.querySelectorAll("[data-list]").forEach((box) => {
       const img = document.createElement("img");
       img.src = item.photo;
       img.alt = item.alt || "";
-      a.append(img);
+      if (box.dataset.list === "videos") { // 영상은 그림을 눌러도 열림
+        const play = make("a", "", "play");
+        play.href = item.link;
+        play.target = "_blank";
+        play.rel = "noopener";
+        play.tabIndex = -1;
+        play.setAttribute("aria-hidden", "true");
+        play.replaceChildren(img);
+        a.append(play);
+      } else a.append(img);
     }
     if (item.color) a.style.setProperty("--mark", item.color);
     if (item.no) a.append(make("p", EN ? `Episode ${item.no}` : `${item.no}화`, "no"));
@@ -32,7 +41,7 @@ document.querySelectorAll("[data-list]").forEach((box) => {
     if (show(item.text)) a.append(make("p", item.text, "text"));
     if (item.link) {
       const post = box.dataset.list === "journal";
-      const label = post ? (EN ? "Read" : "글 읽기") : box.dataset.list === "papers" ? (EN ? "View article" : "논문 보기") : EN ? "Visit site" : "사이트 열기";
+      const label = post ? (EN ? "Read" : "글 읽기") : box.dataset.list === "papers" ? (EN ? "View article" : "논문 보기") : box.dataset.list === "videos" ? (EN ? "Watch video" : "영상 보기") : EN ? "Visit site" : "사이트 열기";
       const link = make("a", label, "link");
       link.href = item.link;
       if (!post) {

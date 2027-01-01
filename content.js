@@ -268,6 +268,16 @@ const CONTENT = {
     { when: "2011.10 ~ 11", title: "베트남 해외봉사", text: "박장 지역" },
   ],
 
+  // 발표하거나 출연한 영상: 누르면 유튜브가 열림
+  videos: [
+    { when: "2026.03", title: "피아니스트의 관절 건강 관리를 위한 |다학제적 치료접근", text: "대한예술의학회 |제6회 춘계학술대회 발표", link: "https://youtu.be/8FeUpZrij3s",
+      photo: "images/video-pianists.webp", alt: "연세대학교에서 피아니스트의 관절 건강을 발표하는 이화경" },
+    { when: "2025", title: "무용가를 위한 |손상 후 재활 프로그램", text: "대한예술의학회 |제4회 동계학술대회 발표", link: "https://youtu.be/4lrF9f-2gDQ",
+      photo: "images/video-dancers.webp", alt: "무용가의 손상 후 재활을 발표하는 이화경" },
+    { when: "2025", title: "물치즈 온더 블럭, |이화경 편", text: "경남대학교 물리치료학과 |유튜브 인터뷰 출연", link: "https://youtu.be/BWjb-YobCYo",
+      photo: "images/video-interview.webp", alt: "두 진행자 사이에 앉아 인터뷰하는 이화경" },
+  ],
+
   // 직접 만든 서비스. link는 바로가기 주소, photo는 첫 화면 캡처
   projects: [
     { title: "PTcare", text: "방문운동 평가와 기록을 |한곳에서 관리하는 플랫폼\nBBS, MBI, MoCA와 신체기능 평가를 |대상자와 회차별로 이어서 기록합니다.", link: "https://www.ptcarenote.kr/",

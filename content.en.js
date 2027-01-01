@@ -214,6 +214,15 @@ So that everyone can live |their own life, |on their own terms.`,
     { when: "2011.10 – 11", title: "Overseas volunteer, Vietnam", text: "Bac Giang" },
   ],
 
+  videos: [
+    { when: "2026.03", title: "Multidisciplinary Approaches |to Joint Health in Pianists", text: "Talk at the KAMA 6th Spring Conference, |in Korean", link: "https://youtu.be/8FeUpZrij3s",
+      photo: "images/video-pianists.webp", alt: "Hwa Gyeong Lee giving a talk on joint health in pianists" },
+    { when: "2025", title: "Rehabilitation Program |for Dancers", text: "Talk at the KAMA 4th Winter Conference, |in Korean", link: "https://youtu.be/4lrF9f-2gDQ",
+      photo: "images/video-dancers.webp", alt: "Hwa Gyeong Lee giving a talk on rehabilitation for dancers" },
+    { when: "2025", title: "Interview with |Hwa Gyeong Lee", text: "YouTube channel of |Kyungnam University Physical Therapy, |in Korean", link: "https://youtu.be/BWjb-YobCYo",
+      photo: "images/video-interview.webp", alt: "Hwa Gyeong Lee seated between two interviewers" },
+  ],
+
   projects: [
     { title: "PTcare", text: "A platform for managing home-visit exercise |assessments and records in one place\nIt tracks BBS, MBI, MoCA and physical function tests |by client and session. In Korean.", link: "https://www.ptcarenote.kr/",
       photo: "images/service-ptcare.webp", alt: "PTcare start page" },

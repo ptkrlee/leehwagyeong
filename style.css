@@ -220,3 +220,9 @@ h3 .ln+.ln,h4 .ln+.ln{font-weight:400}
 :lang(en) .prose p:first-child{font-size:1.25rem}
 .prose p:last-child{line-height:1.6;margin-top:2em}
 .prose p:last-child .ln+.ln{margin-top:.5em;font-weight:600}
+/* 영상: 그림 오른쪽 아래에 재생 표시(얼굴을 가리지 않게) */
+.videos article{grid-row:span 5}
+.videos img{aspect-ratio:16/9;object-position:center;margin:0;display:block;border:0}
+.play{position:relative;display:block;margin-bottom:16px}
+.play::before{content:"";position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:var(--magenta)}
+.play::after{content:"";position:absolute;right:26px;bottom:26px;border:8px solid transparent;border-left:13px solid #fff;border-right:0}
