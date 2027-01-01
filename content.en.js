@@ -22,21 +22,21 @@ const CONTENT = {
       text: "I play the violin, |and I study how musicians |can keep playing for a lifetime." },
   ],
 
-  about: `Getting out of bed on your own in the morning.
-Walking to the market nearby and back.
-Sitting down at the table with someone you love.
-And playing again the instrument you have loved for years.
+  about: `Getting out of bed |on your own in the morning.
+Walking to the market nearby |and back.
+Sitting down at the table |with someone you love.
+And playing again |the instrument |you have loved for years.
 
-An ordinary day, the kind we pass through without noticing, is made of countless physical abilities and movements.
+An ordinary day, |the kind we pass through without noticing, |is made of countless |physical abilities and movements.
 
-The people I met in the clinic as a physical therapist, the data I worked through as a researcher, and the questions I shared with students as an educator all led me to one subject.
+The people I met in the clinic |as a physical therapist, |the data I worked through as a researcher, |and the questions I shared with students |as an educator |all led me to one subject.
 
-How can we go on living as ourselves as we grow older, and after illness or disability?
+How can we go on living as ourselves |as we grow older, |and after illness or disability?
 
-I study human movement and everyday life, from geriatric rehabilitation, sarcopenia and integrated community care to performing arts medicine and digital health.
+I study human movement and everyday life, |from geriatric rehabilitation, sarcopenia |and integrated community care |to performing arts medicine |and digital health.
 
-There is one reason I keep researching, teaching and taking on new challenges.
-So that everyone can live their own life, on their own terms.`,
+There is one reason |I keep researching, teaching |and taking on new challenges.
+So that everyone can live |their own life, |on their own terms.`,
 
   expertise: [
     { title: "Healthy Aging", color: "#008765",

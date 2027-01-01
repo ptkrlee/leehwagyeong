@@ -209,3 +209,14 @@ h3 .ln+.ln,h4 .ln+.ln{font-weight:400}
 .dark .slogan{margin-top:20px}
 .tags{display:block;position:absolute;right:24px;left:72.5vw;top:11.5vw;color:var(--black);font-size:max(11.5px,3.35vw);font-weight:600;line-height:1.4;letter-spacing:-.01em}
 .tags p{padding-block:1.9vw;border-bottom:1px solid #c9ccd3;white-space:nowrap}}
+/* 소개 첫 문단: 문장마다 전문 분야와 같은 색. 문장 사이는 띄워서 한 문장씩 읽히게 */
+.prose p:first-child{font-size:1.4rem;line-height:1.5;font-weight:500}
+.prose p:first-child .ln+.ln{margin-top:.65em}
+.prose p:first-child .ln:nth-child(1){color:var(--magenta)}
+.prose p:first-child .ln:nth-child(2){color:#008765}
+.prose p:first-child .ln:nth-child(3){color:#0047C7}
+.prose p:first-child .ln:nth-child(4){color:#E5162B}
+.prose p:first-child+p{margin-top:2.2em}
+:lang(en) .prose p:first-child{font-size:1.25rem}
+.prose p:last-child{line-height:1.6;margin-top:2em}
+.prose p:last-child .ln+.ln{margin-top:.5em;font-weight:600}
