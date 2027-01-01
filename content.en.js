@@ -14,11 +14,11 @@ const CONTENT = {
   ],
 
   identity: [
-    { title: "Researcher", photo: "images/researcher.webp", alt: "Hwa Gyeong Lee in a white coat with arms crossed",
+    { title: "Researcher", color: "#008765", photo: "images/researcher.webp", alt: "Hwa Gyeong Lee in a white coat with arms crossed",
       text: "As a physical therapist, |I take questions from the clinic |into research and technology." },
-    { title: "Educator", photo: "images/speaker.webp", alt: "Hwa Gyeong Lee smiling, chin resting on one hand",
+    { title: "Educator", color: "#0047C7", photo: "images/speaker.webp", alt: "Hwa Gyeong Lee smiling, chin resting on one hand",
       text: "I teach healthy movement |in university classrooms |and in the community." },
-    { title: "Musician", photo: "images/musician.webp", alt: "Hwa Gyeong Lee playing the violin on stage",
+    { title: "Musician", color: "#E5162B", photo: "images/musician.webp", alt: "Hwa Gyeong Lee playing the violin on stage",
       text: "I play the violin, |and I study how musicians |can keep playing for a lifetime." },
   ],
 

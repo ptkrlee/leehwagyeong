@@ -91,7 +91,7 @@ h1{font-size:clamp(3.4rem,6.6vw,5.6rem)}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .faces img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .faces h3{font:600 1.45rem var(--serif);margin-top:20px}
-.faces h3 .ln::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--magenta);margin-left:4px}
+.faces h3 .ln::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mark,var(--magenta));margin-left:4px}
 .faces .text{color:var(--soft);margin-top:6px}
 @media(max-width:760px){.faces{grid-template-columns:1fr;gap:44px}}
 @media(max-width:385px){nav a{font-size:.8rem;letter-spacing:-.02em}:lang(en) nav a{font-size:.7rem}}

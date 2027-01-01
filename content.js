@@ -32,11 +32,11 @@ const CONTENT = {
 
   // 소개 아래의 세 가지 모습. photo는 images 폴더의 사진 이름
   identity: [
-    { title: "연구하는 사람", photo: "images/researcher.webp", alt: "흰 가운을 입고 팔짱을 낀 이화경",
+    { title: "연구하는 사람", color: "#008765", photo: "images/researcher.webp", alt: "흰 가운을 입고 팔짱을 낀 이화경",
       text: "물리치료사로 임상에서 만난 질문을 |연구와 기술로 풀어갑니다." },
-    { title: "나누는 사람", photo: "images/speaker.webp", alt: "턱을 괴고 미소 짓는 이화경",
+    { title: "나누는 사람", color: "#0047C7", photo: "images/speaker.webp", alt: "턱을 괴고 미소 짓는 이화경",
       text: "대학 강의실과 지역사회에서 |건강한 움직임을 이야기합니다." },
-    { title: "연주하는 사람", photo: "images/musician.webp", alt: "무대에서 바이올린을 연주하는 이화경",
+    { title: "연주하는 사람", color: "#E5162B", photo: "images/musician.webp", alt: "무대에서 바이올린을 연주하는 이화경",
       text: "바이올린을 연주하며, |연주자가 오래 연주할 수 있는 |몸을 연구합니다." },
   ],
 
