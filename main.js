@@ -164,3 +164,23 @@ lang.addEventListener("click", () => {
   const here = [...document.querySelectorAll("section:not([hidden])")].filter((s) => s.getBoundingClientRect().top <= y).pop();
   lang.hash = here ? here.id : "";
 });
+
+// 자동 새로고침: 저장된 예전 화면이 열렸으면 새 화면으로 바꿈.
+// 내용을 고쳐 올릴 때 index.html과 en.html의 ?v= 숫자를 함께 올려야 알아차림
+const version = (html) => (html.match(/main\.js\?v=(\d+)/) || [])[1];
+const mine = version(document.documentElement.outerHTML);
+let checked = 0;
+const refresh = async () => {
+  if (document.visibilityState !== "visible" || Date.now() - checked < 30000) return;
+  checked = Date.now();
+  try {
+    const res = await fetch(location.pathname + location.search, { cache: "reload" }); // 저장된 화면도 새것으로 바뀜
+    const latest = res.ok && version(await res.text());
+    const typing = [...form.elements].some((f) => f.matches("input, textarea") && f.value); // 제안서를 쓰는 중이면 그대로 둠
+    if (!latest || Number(latest) <= Number(mine) || typing || sessionStorage.getItem("refreshed") === latest) return;
+    sessionStorage.setItem("refreshed", latest); // 같은 버전으로 두 번 새로고침하지 않음
+    location.reload();
+  } catch {} // 인터넷이 끊겨 있으면 그냥 둠
+};
+addEventListener("pageshow", refresh);
+document.addEventListener("visibilitychange", refresh);
