@@ -66,11 +66,11 @@ So that everyone can live their own life, on their own terms.`,
   ],
 
   past: [
-    { when: "2023.03 – |2026 fall semester", title: "Kyungnam University, |Department of Physical Therapy", text: "Adjunct lecturer\nIntegumentary physical therapy, |rehabilitation medicine, |evidence-based physical therapy, |medical law, |diagnostic imaging, |clinical documentation" },
+    { when: "2023.03 – |2026 fall semester", title: "Kyungnam University, |Department of Physical Therapy", text: "Lecturer\nIntegumentary physical therapy, |rehabilitation medicine, |evidence-based physical therapy, |medical law, |diagnostic imaging, |clinical documentation" },
     { when: "2025.12 – 2026.02", title: "Smart Gym-Based Active Senior |Healthcare Research Center, |Pukyong National University", text: "Postdoctoral researcher" },
     { when: "2025.01 – 2025.12", title: "Dankook University Hospital", text: "Researcher\nAI-based automated toileting care robot" },
     { when: "2024.03 – 2025.02", title: "Gagopa Integrated Senior Welfare Center", text: "Physical therapist" },
-    { when: "2021.03 – 2023.02", title: "Severance Rehabilitation Hospital, |Yonsei University Health System", text: "Physical therapist" },
+    { when: "2021.03 – 2023.02", title: "Severance Rehabilitation Hospital, |Yonsei University Health System", text: "Physical therapist, Rehabilitation Team 1\nRotations: |adult inpatient physical therapy, |robotic rehabilitation center, |bedside physical therapy, |pain clinic" },
   ],
 
   education: [
