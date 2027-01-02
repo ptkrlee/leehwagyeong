@@ -196,6 +196,7 @@ So that everyone can live |their own life, |on their own terms.`,
   ],
 
   programs: [
+    { when: "2026", title: "Rehabilitation exercise videos |for the Tongyeong region", text: "Tongyeong Red Cross Hospital\nExercise program design, scriptwriting |and on-set direction" },
     { when: "2024", title: "“Million Dollar Legs” |exercise program for older adults", text: "Changwon Facilities Corporation" },
     { when: "2022", title: "Video content on exercises |for dementia prevention", text: "Severance Hospital YouTube channel" },
     { when: "2019 – 2023", title: "Marine healing programs |(walking, breathing, |meditation, heat therapy)", text: "Ministry of Oceans and Fisheries" },
